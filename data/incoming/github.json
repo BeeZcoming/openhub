@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:42:06.830072",
+  "generated_at": "2026-12-03T22:26:00.672459",
   "items": [
     {
       "id": "gh-public-apis-public-apis",
@@ -24,13 +24,13 @@
         "list"
       ],
       "license": "MIT",
-      "stars": 502626,
+      "stars": 502821,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -59,13 +59,13 @@
         "claude"
       ],
       "license": "NOASSERTION",
-      "stars": 179118,
+      "stars": 179197,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -94,13 +94,13 @@
         "grok"
       ],
       "license": "MIT",
-      "stars": 158752,
+      "stars": 158986,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -129,13 +129,13 @@
         "deepagents"
       ],
       "license": "MIT",
-      "stars": 150303,
+      "stars": 150356,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -164,13 +164,13 @@
         "cursorai"
       ],
       "license": "GPL-3.0",
-      "stars": 144975,
+      "stars": 145007,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -199,13 +199,13 @@
         "multi-platform"
       ],
       "license": "MIT",
-      "stars": 121335,
+      "stars": 121409,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -234,13 +234,13 @@
         "command-line-tool"
       ],
       "license": "Apache-2.0",
-      "stars": 88562,
+      "stars": 88704,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -269,13 +269,13 @@
         "llm"
       ],
       "license": "Apache-2.0",
-      "stars": 88389,
+      "stars": 88452,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -304,13 +304,13 @@
         "career-ops"
       ],
       "license": "MIT",
-      "stars": 86144,
+      "stars": 86357,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -339,13 +339,13 @@
         "cursor"
       ],
       "license": "AGPL-3.0",
-      "stars": 85076,
+      "stars": 85347,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -374,13 +374,13 @@
         "in-memory-database"
       ],
       "license": "NOASSERTION",
-      "stars": 77929,
+      "stars": 77938,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -409,13 +409,13 @@
         "website"
       ],
       "license": "MIT",
-      "stars": 66834,
+      "stars": 66841,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -444,13 +444,13 @@
         "microblog"
       ],
       "license": "MIT",
-      "stars": 64838,
+      "stars": 64862,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -479,13 +479,13 @@
         "hacktoberfest"
       ],
       "license": "NOASSERTION",
-      "stars": 61816,
+      "stars": 61862,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -514,13 +514,13 @@
         "good-first-contribution"
       ],
       "license": "MIT",
-      "stars": 57073,
+      "stars": 57084,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -549,13 +549,13 @@
         "c-plus-plus"
       ],
       "license": "CC0-1.0",
-      "stars": 51650,
+      "stars": 51663,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -584,13 +584,13 @@
         "t3-stack"
       ],
       "license": "MIT",
-      "stars": 50551,
+      "stars": 50574,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -619,13 +619,13 @@
         "rust"
       ],
       "license": "Apache-2.0",
-      "stars": 50163,
+      "stars": 50187,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -654,13 +654,13 @@
         "frontend"
       ],
       "license": null,
-      "stars": 48616,
+      "stars": 48627,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -689,13 +689,13 @@
         "open-source"
       ],
       "license": "NOASSERTION",
-      "stars": 46348,
+      "stars": 46378,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -724,13 +724,13 @@
         "headless"
       ],
       "license": "MIT",
-      "stars": 46101,
+      "stars": 46124,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -759,13 +759,13 @@
         "hacktoberfest"
       ],
       "license": "Apache-2.0",
-      "stars": 45962,
+      "stars": 45966,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -794,13 +794,13 @@
         "enterprise"
       ],
       "license": "MIT",
-      "stars": 45726,
+      "stars": 45782,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -829,13 +829,13 @@
         "dropbox"
       ],
       "license": "AGPL-3.0",
-      "stars": 44316,
+      "stars": 44320,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -864,13 +864,13 @@
         "instruction-set"
       ],
       "license": "Apache-2.0",
-      "stars": 43812,
+      "stars": 43881,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -899,13 +899,13 @@
         "open-source"
       ],
       "license": "AGPL-3.0",
-      "stars": 42897,
+      "stars": 42996,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -934,13 +934,13 @@
         "investigation"
       ],
       "license": "MIT",
-      "stars": 41523,
+      "stars": 41554,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -969,13 +969,13 @@
         "coding-agent"
       ],
       "license": "MIT",
-      "stars": 41214,
+      "stars": 41212,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -1003,13 +1003,13 @@
         "screen-recorder"
       ],
       "license": "MIT",
-      "stars": 40038,
+      "stars": 40041,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
@@ -1038,13 +1038,13 @@
         "rust"
       ],
       "license": "Apache-2.0",
-      "stars": 39668,
+      "stars": 39683,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-02",
-      "updated_at": "2026-12-02",
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
       "releases": {
         "tag": null,
         "assets": []
