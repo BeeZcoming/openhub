@@ -14,13 +14,13 @@
 <p align="center"><strong>首个开源的，代理化（agentic）的视频制作系统</strong></p>
 
 <p align="center">
-  <a href="#从您已经喜欢的视频开始">粘贴参考视频</a> &nbsp;·&nbsp;
-  <a href="#快速开始">快速开始</a> &nbsp;·&nbsp;
-  <a href="#尝试这些提示词">尝试这些提示词</a> &nbsp;·&nbsp;
+  <a href="https://openmontage.video/#download">下载 Studio</a> &nbsp;·&nbsp;
+  <a href="#看看你可以创作或剪辑哪些视频">示例</a> &nbsp;·&nbsp;
+  <a href="#快速开始">自行安装</a> &nbsp;·&nbsp;
+  <a href="#尝试这些提示词">提示词</a> &nbsp;·&nbsp;
   <a href="#流水线">流水线</a> &nbsp;·&nbsp;
-  <a href="#工作原理">工作原理</a> &nbsp;·&nbsp;
   <a href="docs/PROVIDERS.md">提供商</a> &nbsp;·&nbsp;
-  <a href="AGENT_GUIDE.md">智能体指南</a>
+  <a href="#工作原理">工作原理</a>
 </p>
 
 <p align="center">
@@ -44,43 +44,67 @@
 
 将您的 AI 编程助手变成一个完整的视频制作工作室。用通俗的语言描述您的需求——您的智能体会自动处理研究、脚本编写、资产生成、剪辑以及最终合成。
 
-**重要的区别：** OpenMontage 可以制作基于图像生成的视频，但它也能为免费/开源工作流制作真正的**原生视频（video video）**：智能体会从免费的免版税素材和开源档案中建立语料库，检索实际的动态画面，将它们剪辑到时间线中，并渲染出成品。这绝非通常那种“让几张静态图片动起来就称为视频”的把戏。
+最简单的入门方式是使用我们的桌面应用 **[OpenMontage Studio](https://openmontage.video/)**。如果您想自行配置开源项目，请参阅[快速开始](#快速开始)。
 
-<div align="center">
-  <video src="https://github.com/user-attachments/assets/f77ce7a4-68b8-4f94-a287-e94bf50a32e1" width="100%" controls></video>
-</div>
+## 看看你可以创作或剪辑哪些视频
 
-> **“来自明天的信号 (SIGNAL FROM TOMORROW)”** — 一部完全通过 OpenMontage 制作的电影级科幻预告片：包括概念、剧本、场景规划、Veo 生成的动态片段、配乐以及 Remotion 合成。
-
-<div align="center">
-  <video src="https://github.com/user-attachments/assets/8daca07f-cdf8-4bec-89c3-9dc2176363fa" width="100%" controls></video>
-</div>
-
-> **“最后的香蕉 (THE LAST BANANA)”** — 一部 60 秒皮克斯风格的动画短片，讲述了一根孤独的香蕉与奇异果建立友谊的故事。使用了 6 个 Kling v3 生成的动态片段（通过 fal.ai）、Google Chirp3-HD 旁白、免版税钢琴曲、TikTok 风格的词级字幕以及 Remotion 合成。总成本：**1.33 美元**。
-
-<div align="center">
-  <video src="https://github.com/user-attachments/assets/8a6d2cc3-7ad2-46f5-922f-a8e3e5848d9f" width="100%" controls></video>
-</div>
-
-> **“虚空神经接口 (VOID — Neural Interface)”** — 仅使用一个 API 密钥 (OpenAI) 制作的产品广告。包含 4 张 AI 生成的图像 (gpt-image-1)、TTS 旁白、自动获取的免版税音乐、通过 WhisperX 生成的词级字幕以及 Remotion 数据可视化。总成本：**0.69 美元**。零手动资产工作。
-
-<div align="center">
-  <video src="https://github.com/user-attachments/assets/3c5d7122-7198-43e2-a97d-ed27558dd324" width="100%" controls></video>
-</div>
-
-> **“糖果乐园的午后 (Afternoon in Candyland)”** — 一部吉卜力风格的动漫。一个小女孩在糖果门、软糖河和棒棒糖花园中奇妙的午后冒险。包含 12 张 FLUX 生成的图像，配有多图交叉淡入淡出、电影级摄像机运动（缩放、平移、Ken Burns 特效）、闪光/花瓣/萤火虫粒子叠加效果，以及带有自动检测能量偏移的环境音乐。总成本：**0.15 美元**。无需视频生成，无需手动剪辑。
-
-<div align="center">
-  <video src="https://github.com/user-attachments/assets/e8dc5e32-5c70-46de-bd52-eef887719d13" width="100%" controls></video>
-</div>
-
-> **“森林之灵 (Mori no Seishin)”** — 一部吉卜力风格的动漫，讲述森林之灵穿过古老树林的旅程。包含 12 张 FLUX 生成的图像，配有视差交叉淡入淡出、漂移和平移的摄像机运动、萤火虫和花瓣粒子、电影级暗角光照效果以及环境森林配乐。总成本：**0.15 美元**。通过 Remotion 动画引擎让静态图像栩栩如生。
-
-<div align="center">
-  <video src="https://github.com/user-attachments/assets/9cf633d9-c264-4961-bfd0-b1db188654aa" width="100%" controls></video>
-</div>
-
-> **“潜入深渊 (Into the Abyss)”** — 以动漫风格渲染的深海探索。生物发光的花园、珊瑚大教堂和发光生物 — 12 张 FLUX 生成的图像，配有闪烁和薄雾粒子叠加、光线特效、平滑的摄像机运动和海洋环境配乐。总成本：**0.15 美元**。完全不需要视频生成 API。
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%"><strong>电影镜头</strong><video src="https://github.com/user-attachments/assets/ab604493-4a7c-4d84-86b5-3d11afe96b3b" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>动态图形</strong><video src="https://github.com/user-attachments/assets/a46da26d-c674-42c8-a810-7fece8d8aca6" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>一镜到底</strong><video src="https://github.com/user-attachments/assets/10170b14-20e3-462d-b51a-7271acf831d7" controls></video></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><strong>游戏广告</strong><video src="https://github.com/user-attachments/assets/149888d5-757e-4a3b-bc5f-5a0feedf3062" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>品牌宣传</strong><video src="https://github.com/user-attachments/assets/7c3c3e03-ccb4-4792-a6b6-be33fe7a6431" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>产品演示</strong><video src="https://github.com/user-attachments/assets/0f748599-fa06-499f-b55c-94024dc0f5af" controls></video></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><strong>三维世界</strong><video src="https://github.com/user-attachments/assets/d7b3b382-cde7-49c1-b45e-19717e8d98c8" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>手绘动画</strong><video src="https://github.com/user-attachments/assets/8d09066d-b78d-4ae8-a05a-6ee84c84bc63" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>文档讲解</strong><video src="https://github.com/user-attachments/assets/e458d5d8-eb90-4547-898c-918d98e74b09" controls></video></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><strong>AI 主持人</strong><video src="https://github.com/user-attachments/assets/a0e1df6f-b37f-4d12-9fe1-cccdb1bb2c72" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>用户视角广告</strong><video src="https://github.com/user-attachments/assets/04324bc0-6503-45a9-aa07-68fab4ac241a" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>动画短片</strong><video src="https://github.com/user-attachments/assets/ac2d159a-919f-483a-a6d2-a9244e5103d9" controls></video></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><strong>产品动画</strong><video src="https://github.com/user-attachments/assets/76e08458-5745-4799-98de-401f63da9ca0" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>商业广告</strong><video src="https://github.com/user-attachments/assets/ebe40abb-c7e0-42e1-8468-f5e1f43bf842" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>参考广告</strong><video src="https://github.com/user-attachments/assets/56782d7a-26a2-4c8a-846f-aa7f152b2c02" controls></video></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><strong>应用界面</strong><video src="https://github.com/user-attachments/assets/c3d91696-a982-42d8-9dde-83bc1fa0dd25" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>配色方案</strong><video src="https://github.com/user-attachments/assets/2c7cfa54-3d0d-4669-af7e-e484f953cbff" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>屏幕跟踪</strong><video src="https://github.com/user-attachments/assets/c8c75ff6-a5ba-44e6-9107-05ba714290a8" controls></video></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><strong>视频调色</strong><video src="https://github.com/user-attachments/assets/8051e57a-1cb5-45bf-8701-9c9ea68009ed" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>局部换色</strong><video src="https://github.com/user-attachments/assets/3d11d676-e049-43d6-af7b-91c8d7dc0f5e" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>替换背景</strong><video src="https://github.com/user-attachments/assets/b666efe8-538d-45b8-b37f-ae0ae1686ca2" controls></video></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><strong>替换角色</strong><video src="https://github.com/user-attachments/assets/a72cf26a-7323-4377-92a2-84914cd7dbe3" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>照片抠图</strong><video src="https://github.com/user-attachments/assets/dad4f445-775a-4b25-8dcf-9991a69f5583" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>提升分辨率</strong><video src="https://github.com/user-attachments/assets/2229b4e8-f2eb-4751-8c0c-89a2eb537cf9" controls></video></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><strong>精简剪辑</strong><video src="https://github.com/user-attachments/assets/6ba8c8de-843c-4325-9e2a-1877fabffac3" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>卡点剪辑</strong><video src="https://github.com/user-attachments/assets/0fdbea9b-2931-4f0e-8819-d2e6138eca4f" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>多机位播客</strong><video src="https://github.com/user-attachments/assets/1e267df2-f520-424a-b3b7-c1d88f025cd3" controls></video></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><strong>竖屏重构</strong><video src="https://github.com/user-attachments/assets/2a7a35c9-938e-47c9-b6d8-e9529495ae26" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>画面防抖</strong><video src="https://github.com/user-attachments/assets/2a6b8232-0c8e-4da0-8598-9a3c66e3705f" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>字幕样式</strong><video src="https://github.com/user-attachments/assets/482e7ea4-b036-40d2-ab8e-3802a1ed120d" controls></video></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><strong>声音设计</strong><video src="https://github.com/user-attachments/assets/fc1e8011-738e-4170-86fe-89823c2f846a" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>调整音乐时长</strong><video src="https://github.com/user-attachments/assets/5aa6fa9f-c01f-4739-b364-87de81cba82f" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>多语言配音</strong><video src="https://github.com/user-attachments/assets/757b8288-803b-47bd-b5f7-e1a6db49cb7f" controls></video></td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://www.youtube.com/@OpenMontage?sub_confirmation=1"><strong>订阅 YouTube 上的 @OpenMontage</strong></a>，第一时间观看发布的最新视频 — 每个视频都包含了完整的提示词、流水线、使用的工具和成本，方便您自行复现。
@@ -623,6 +647,8 @@ OpenMontage 兼容所有能够读取文件并执行 Python 的 AI 编程助手�
 ---
 
 ## 参与贡献
+
+[评审指南](docs/PR_REVIEW_GUIDE.md) · [智能体指南](AGENT_GUIDE.md)
 
 OpenMontage 被设计为高度可扩展的。最常见的两种贡献是：
 
