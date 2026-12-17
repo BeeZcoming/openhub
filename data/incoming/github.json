@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:22:58.403851",
+  "generated_at": "2026-12-17T03:38:03.976712",
   "items": [
     {
       "id": "gh-public-apis-public-apis",
@@ -24,13 +24,13 @@
         "list"
       ],
       "license": "MIT",
-      "stars": 505071,
+      "stars": 505192,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -59,13 +59,13 @@
         "claude"
       ],
       "license": "NOASSERTION",
-      "stars": 180134,
+      "stars": 180170,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -94,13 +94,13 @@
         "grok"
       ],
       "license": "MIT",
-      "stars": 161768,
+      "stars": 161909,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -129,13 +129,13 @@
         "deepagents"
       ],
       "license": "MIT",
-      "stars": 150852,
+      "stars": 150888,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -164,13 +164,13 @@
         "cursorai"
       ],
       "license": "GPL-3.0",
-      "stars": 145191,
+      "stars": 145199,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -199,13 +199,13 @@
         "multi-platform"
       ],
       "license": "MIT",
-      "stars": 122253,
+      "stars": 122294,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -234,13 +234,13 @@
         "command-line-tool"
       ],
       "license": "Apache-2.0",
-      "stars": 90054,
+      "stars": 90129,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -269,48 +269,13 @@
         "llm"
       ],
       "license": "Apache-2.0",
-      "stars": 89058,
+      "stars": 89089,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
-      "releases": {
-        "tag": null,
-        "assets": []
-      }
-    },
-    {
-      "id": "gh-career-ops-hq-career-ops",
-      "type": "software",
-      "title": {
-        "zh": "career-ops",
-        "en": "career-ops"
-      },
-      "description": {
-        "zh": "",
-        "en": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs."
-      },
-      "url": "https://github.com/career-ops-hq/career-ops",
-      "repo": "career-ops-hq/career-ops",
-      "category": [],
-      "tags": [
-        "agent-skills",
-        "ai-agent",
-        "ai-job-search",
-        "ats",
-        "career-ops",
-        "claude-code"
-      ],
-      "license": "MIT",
-      "stars": 88860,
-      "status": "draft",
-      "featured": false,
-      "managed_by": "bot",
-      "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -339,13 +304,48 @@
         "cursor"
       ],
       "license": "AGPL-3.0",
-      "stars": 88859,
+      "stars": 89080,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "releases": {
+        "tag": null,
+        "assets": []
+      }
+    },
+    {
+      "id": "gh-career-ops-hq-career-ops",
+      "type": "software",
+      "title": {
+        "zh": "career-ops",
+        "en": "career-ops"
+      },
+      "description": {
+        "zh": "",
+        "en": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs."
+      },
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "repo": "career-ops-hq/career-ops",
+      "category": [],
+      "tags": [
+        "agent-skills",
+        "ai-agent",
+        "ai-job-search",
+        "ats",
+        "career-ops",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "stars": 89021,
+      "status": "draft",
+      "featured": false,
+      "managed_by": "bot",
+      "source": "github-api",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -374,13 +374,13 @@
         "in-memory-database"
       ],
       "license": "NOASSERTION",
-      "stars": 77990,
+      "stars": 78006,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -409,13 +409,13 @@
         "website"
       ],
       "license": "MIT",
-      "stars": 66918,
+      "stars": 66922,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -444,13 +444,13 @@
         "microblog"
       ],
       "license": "MIT",
-      "stars": 65126,
+      "stars": 65133,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -479,13 +479,13 @@
         "hacktoberfest"
       ],
       "license": "NOASSERTION",
-      "stars": 62311,
+      "stars": 62331,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -514,13 +514,13 @@
         "good-first-contribution"
       ],
       "license": "MIT",
-      "stars": 57185,
+      "stars": 57191,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -549,13 +549,13 @@
         "c-plus-plus"
       ],
       "license": "CC0-1.0",
-      "stars": 52369,
+      "stars": 52378,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -584,13 +584,13 @@
         "t3-stack"
       ],
       "license": "MIT",
-      "stars": 50892,
+      "stars": 50910,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -619,13 +619,13 @@
         "rust"
       ],
       "license": "Apache-2.0",
-      "stars": 50501,
+      "stars": 50533,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -654,13 +654,13 @@
         "frontend"
       ],
       "license": null,
-      "stars": 48700,
+      "stars": 48701,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -689,13 +689,13 @@
         "hacktoberfest"
       ],
       "license": "Apache-2.0",
-      "stars": 46910,
+      "stars": 46913,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -724,13 +724,13 @@
         "open-source"
       ],
       "license": "NOASSERTION",
-      "stars": 46681,
+      "stars": 46699,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -759,13 +759,13 @@
         "enterprise"
       ],
       "license": "MIT",
-      "stars": 46385,
+      "stars": 46416,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -794,13 +794,13 @@
         "headless"
       ],
       "license": "MIT",
-      "stars": 46287,
+      "stars": 46294,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -829,13 +829,13 @@
         "instruction-set"
       ],
       "license": "Apache-2.0",
-      "stars": 44401,
+      "stars": 44423,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -864,13 +864,13 @@
         "dropbox"
       ],
       "license": "AGPL-3.0",
-      "stars": 44387,
+      "stars": 44390,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -899,13 +899,13 @@
         "open-source"
       ],
       "license": "AGPL-3.0",
-      "stars": 43870,
+      "stars": 43931,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -934,13 +934,13 @@
         "investigation"
       ],
       "license": "MIT",
-      "stars": 41995,
+      "stars": 42017,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -969,13 +969,13 @@
         "coding-agent"
       ],
       "license": "MIT",
-      "stars": 41270,
+      "stars": 41272,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -1003,13 +1003,13 @@
         "screen-recorder"
       ],
       "license": "MIT",
-      "stars": 40048,
+      "stars": 40047,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
@@ -1038,13 +1038,13 @@
         "rust"
       ],
       "license": "Apache-2.0",
-      "stars": 39840,
+      "stars": 39843,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-16",
-      "updated_at": "2026-12-16",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
       "releases": {
         "tag": null,
         "assets": []
