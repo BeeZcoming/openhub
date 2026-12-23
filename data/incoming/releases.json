@@ -7,161 +7,161 @@
         {
           "name": "CC-Switch-v4.0.60-Linux-arm64.AppImage",
           "size": "94.4 MB",
-          "downloads": 366,
+          "downloads": 1011,
           "official_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Linux-arm64.AppImage",
           "sha256": null
         },
         {
           "name": "CC-Switch-v4.0.60-Linux-arm64.AppImage.sig",
           "size": "0.0 MB",
-          "downloads": 23,
+          "downloads": 56,
           "official_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Linux-arm64.AppImage.sig",
           "sha256": null
         },
         {
           "name": "CC-Switch-v4.0.60-Linux-arm64.deb",
           "size": "21.7 MB",
-          "downloads": 337,
+          "downloads": 873,
           "official_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Linux-arm64.deb",
           "sha256": null
         },
         {
           "name": "CC-Switch-v4.0.60-Linux-arm64.deb.sig",
           "size": "0.0 MB",
-          "downloads": 23,
+          "downloads": 44,
           "official_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Linux-arm64.deb.sig",
           "sha256": null
         },
         {
           "name": "CC-Switch-v4.0.60-Linux-arm64.rpm",
           "size": "21.7 MB",
-          "downloads": 41,
+          "downloads": 84,
           "official_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Linux-arm64.rpm",
           "sha256": null
         },
         {
           "name": "CC-Switch-v4.0.60-Linux-arm64.rpm.sig",
           "size": "0.0 MB",
-          "downloads": 21,
+          "downloads": 41,
           "official_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Linux-arm64.rpm.sig",
           "sha256": null
         },
         {
           "name": "CC-Switch-v4.0.60-Linux-x86_64.AppImage",
           "size": "97.2 MB",
-          "downloads": 331,
+          "downloads": 917,
           "official_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Linux-x86_64.AppImage",
           "sha256": null
         },
         {
           "name": "CC-Switch-v4.0.60-Linux-x86_64.AppImage.sig",
           "size": "0.0 MB",
-          "downloads": 24,
+          "downloads": 44,
           "official_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Linux-x86_64.AppImage.sig",
           "sha256": null
         },
         {
           "name": "CC-Switch-v4.0.60-Linux-x86_64.deb",
           "size": "22.7 MB",
-          "downloads": 550,
+          "downloads": 2043,
           "official_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Linux-x86_64.deb",
           "sha256": null
         },
         {
           "name": "CC-Switch-v4.0.60-Linux-x86_64.deb.sig",
           "size": "0.0 MB",
-          "downloads": 27,
+          "downloads": 53,
           "official_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Linux-x86_64.deb.sig",
           "sha256": null
         },
         {
           "name": "CC-Switch-v4.0.60-Linux-x86_64.rpm",
           "size": "22.7 MB",
-          "downloads": 56,
+          "downloads": 137,
           "official_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Linux-x86_64.rpm",
           "sha256": null
         },
         {
           "name": "CC-Switch-v4.0.60-Linux-x86_64.rpm.sig",
           "size": "0.0 MB",
-          "downloads": 17,
+          "downloads": 33,
           "official_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Linux-x86_64.rpm.sig",
           "sha256": null
         },
         {
           "name": "CC-Switch-v4.0.60-macOS.dmg",
           "size": "45.2 MB",
-          "downloads": 16548,
+          "downloads": 48465,
           "official_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-macOS.dmg",
           "sha256": null
         },
         {
           "name": "CC-Switch-v4.0.60-macOS.tar.gz",
           "size": "46.5 MB",
-          "downloads": 329,
+          "downloads": 1109,
           "official_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-macOS.tar.gz",
           "sha256": null
         },
         {
           "name": "CC-Switch-v4.0.60-macOS.tar.gz.sig",
           "size": "0.0 MB",
-          "downloads": 21,
+          "downloads": 41,
           "official_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-macOS.tar.gz.sig",
           "sha256": null
         },
         {
           "name": "CC-Switch-v4.0.60-macOS.zip",
           "size": "45.2 MB",
-          "downloads": 146,
+          "downloads": 483,
           "official_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-macOS.zip",
           "sha256": null
         },
         {
           "name": "CC-Switch-v4.0.60-Windows-arm64-Portable.zip",
           "size": "21.5 MB",
-          "downloads": 201,
+          "downloads": 684,
           "official_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Windows-arm64-Portable.zip",
           "sha256": null
         },
         {
           "name": "CC-Switch-v4.0.60-Windows-arm64.msi",
           "size": "21.5 MB",
-          "downloads": 617,
+          "downloads": 1987,
           "official_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Windows-arm64.msi",
           "sha256": null
         },
         {
           "name": "CC-Switch-v4.0.60-Windows-arm64.msi.sig",
           "size": "0.0 MB",
-          "downloads": 36,
+          "downloads": 91,
           "official_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Windows-arm64.msi.sig",
           "sha256": null
         },
         {
           "name": "CC-Switch-v4.0.60-Windows-Portable.zip",
           "size": "22.6 MB",
-          "downloads": 1389,
+          "downloads": 4440,
           "official_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Windows-Portable.zip",
           "sha256": null
         },
         {
           "name": "CC-Switch-v4.0.60-Windows.msi",
           "size": "22.5 MB",
-          "downloads": 3353,
+          "downloads": 12886,
           "official_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Windows.msi",
           "sha256": null
         },
         {
           "name": "CC-Switch-v4.0.60-Windows.msi.sig",
           "size": "0.0 MB",
-          "downloads": 82,
+          "downloads": 256,
           "official_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Windows.msi.sig",
           "sha256": null
         },
         {
           "name": "latest.json",
           "size": "0.0 MB",
-          "downloads": 8040,
+          "downloads": 27774,
           "official_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/latest.json",
           "sha256": null
         }
@@ -174,14 +174,14 @@
         {
           "name": "langchain_core-1.9.6-py3-none-any.whl",
           "size": "0.6 MB",
-          "downloads": 8,
+          "downloads": 24,
           "official_url": "https://github.com/langchain-ai/langchain/releases/download/langchain-core%3D%3D1.9.6/langchain_core-1.9.6-py3-none-any.whl",
           "sha256": null
         },
         {
           "name": "langchain_core-1.9.6.tar.gz",
           "size": "1.0 MB",
-          "downloads": 11,
+          "downloads": 18,
           "official_url": "https://github.com/langchain-ai/langchain/releases/download/langchain-core%3D%3D1.9.6/langchain_core-1.9.6.tar.gz",
           "sha256": null
         }
@@ -194,238 +194,238 @@
         {
           "name": "godot-4.8-stable.tar.xz",
           "size": "54.3 MB",
-          "downloads": 2860,
+          "downloads": 3259,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/godot-4.8-stable.tar.xz",
           "sha256": null
         },
         {
           "name": "godot-4.8-stable.tar.xz.sha256",
           "size": "0.0 MB",
-          "downloads": 1092,
+          "downloads": 1208,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/godot-4.8-stable.tar.xz.sha256",
           "sha256": null
         },
         {
           "name": "godot-lib.4.8.stable.mono.template_release.aar",
           "size": "97.0 MB",
-          "downloads": 143,
+          "downloads": 156,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/godot-lib.4.8.stable.mono.template_release.aar",
           "sha256": null
         },
         {
           "name": "godot-lib.4.8.stable.template_release.aar",
           "size": "96.6 MB",
-          "downloads": 266,
+          "downloads": 306,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/godot-lib.4.8.stable.template_release.aar",
           "sha256": null
         },
         {
           "name": "godot-lib.4.8.stable.template_release.perfetto.aar",
           "size": "99.1 MB",
-          "downloads": 75,
+          "downloads": 78,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/godot-lib.4.8.stable.template_release.perfetto.aar",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_android_debug.perfetto.apk",
           "size": "118.3 MB",
-          "downloads": 488,
+          "downloads": 533,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_debug.perfetto.apk",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_android_editor.aab",
           "size": "269.3 MB",
-          "downloads": 165,
+          "downloads": 169,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_editor.aab",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_android_editor.apk",
           "size": "598.0 MB",
-          "downloads": 5964,
+          "downloads": 6488,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_editor.apk",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_android_editor_horizonos.apk",
           "size": "139.5 MB",
-          "downloads": 1863,
+          "downloads": 2024,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_editor_horizonos.apk",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_android_editor_picoos.apk",
           "size": "146.5 MB",
-          "downloads": 1842,
+          "downloads": 2005,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_editor_picoos.apk",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_android_release.perfetto.apk",
           "size": "100.5 MB",
-          "downloads": 1702,
+          "downloads": 1878,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_release.perfetto.apk",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_android_source.perfetto.zip",
           "size": "203.2 MB",
-          "downloads": 107,
+          "downloads": 110,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_source.perfetto.zip",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_export_templates.tpz",
           "size": "1288.5 MB",
-          "downloads": 136055,
+          "downloads": 160839,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_export_templates.tpz",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_linux.arm32.zip",
           "size": "57.1 MB",
-          "downloads": 177,
+          "downloads": 192,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.arm32.zip",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_linux.arm64.zip",
           "size": "60.7 MB",
-          "downloads": 4568,
+          "downloads": 5319,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.arm64.zip",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_linux.x86_32.zip",
           "size": "60.3 MB",
-          "downloads": 139,
+          "downloads": 148,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_32.zip",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_linux.x86_64.zip",
           "size": "63.9 MB",
-          "downloads": 172702,
+          "downloads": 203528,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_macos.arm64.zip",
           "size": "63.3 MB",
-          "downloads": 52239,
+          "downloads": 58852,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_macos.arm64.zip",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_macos.x86_64.zip",
           "size": "69.8 MB",
-          "downloads": 2760,
+          "downloads": 3166,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_macos.x86_64.zip",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_mono_export_templates.tpz",
           "size": "1129.6 MB",
-          "downloads": 9388,
+          "downloads": 12008,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_export_templates.tpz",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_mono_linux_arm32.zip",
           "size": "86.3 MB",
-          "downloads": 88,
+          "downloads": 91,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_linux_arm32.zip",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_mono_linux_arm64.zip",
           "size": "89.9 MB",
-          "downloads": 196,
+          "downloads": 225,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_linux_arm64.zip",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_mono_linux_x86_32.zip",
           "size": "89.5 MB",
-          "downloads": 107,
+          "downloads": 112,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_linux_x86_32.zip",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_mono_linux_x86_64.zip",
           "size": "93.1 MB",
-          "downloads": 18846,
+          "downloads": 24409,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_linux_x86_64.zip",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_mono_macos.arm64.zip",
           "size": "92.4 MB",
-          "downloads": 2969,
+          "downloads": 3392,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_macos.arm64.zip",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_mono_macos.x86_64.zip",
           "size": "99.0 MB",
-          "downloads": 205,
+          "downloads": 231,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_macos.x86_64.zip",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_mono_win32.zip",
           "size": "99.1 MB",
-          "downloads": 376,
+          "downloads": 409,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_win32.zip",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_mono_win64.zip",
           "size": "96.6 MB",
-          "downloads": 10975,
+          "downloads": 13144,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_win64.zip",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_mono_windows_arm64.zip",
           "size": "97.0 MB",
-          "downloads": 321,
+          "downloads": 341,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_windows_arm64.zip",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_web_editor.zip",
           "size": "36.6 MB",
-          "downloads": 359,
+          "downloads": 382,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_web_editor.zip",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_win32.exe.zip",
           "size": "69.2 MB",
-          "downloads": 534,
+          "downloads": 569,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_win32.exe.zip",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_win64.exe.zip",
           "size": "66.8 MB",
-          "downloads": 101191,
+          "downloads": 115702,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_win64.exe.zip",
           "sha256": null
         },
         {
           "name": "Godot_v4.8-stable_windows_arm64.exe.zip",
           "size": "67.1 MB",
-          "downloads": 672,
+          "downloads": 756,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_windows_arm64.exe.zip",
           "sha256": null
         },
         {
           "name": "SHA512-SUMS.txt",
           "size": "0.0 MB",
-          "downloads": 55866,
+          "downloads": 70471,
           "official_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/SHA512-SUMS.txt",
           "sha256": null
         }
@@ -438,245 +438,245 @@
         {
           "name": "checksums.txt",
           "size": "0.0 MB",
-          "downloads": 52560,
+          "downloads": 63762,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/checksums.txt",
           "sha256": null
         },
         {
           "name": "rtk-1.4.0-1.aarch64.rpm",
           "size": "6.4 MB",
-          "downloads": 49,
+          "downloads": 51,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-1.4.0-1.aarch64.rpm",
           "sha256": null
         },
         {
           "name": "rtk-1.4.0-1.x86_64.rpm",
           "size": "7.2 MB",
-          "downloads": 78,
+          "downloads": 89,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-1.4.0-1.x86_64.rpm",
           "sha256": null
         },
         {
           "name": "rtk-aarch64-apple-darwin.tar.gz",
           "size": "6.1 MB",
-          "downloads": 21825,
+          "downloads": 25747,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-aarch64-apple-darwin.tar.gz",
           "sha256": null
         },
         {
           "name": "rtk-aarch64-unknown-linux-gnu.tar.gz",
           "size": "6.4 MB",
-          "downloads": 961,
+          "downloads": 1580,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-aarch64-unknown-linux-gnu.tar.gz",
           "sha256": null
         },
         {
           "name": "rtk-aarch64-unknown-linux-musl.tar.gz",
           "size": "6.5 MB",
-          "downloads": 2264,
+          "downloads": 2815,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-aarch64-unknown-linux-musl.tar.gz",
           "sha256": null
         },
         {
           "name": "rtk-oss-1.4.0-1.aarch64.rpm",
           "size": "5.4 MB",
-          "downloads": 23,
+          "downloads": 25,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-1.4.0-1.aarch64.rpm",
           "sha256": null
         },
         {
           "name": "rtk-oss-1.4.0-1.x86_64.rpm",
           "size": "6.1 MB",
-          "downloads": 32,
+          "downloads": 36,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-1.4.0-1.x86_64.rpm",
           "sha256": null
         },
         {
           "name": "rtk-oss-aarch64-apple-darwin.tar.gz",
           "size": "5.1 MB",
-          "downloads": 1250,
+          "downloads": 1517,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-aarch64-apple-darwin.tar.gz",
           "sha256": null
         },
         {
           "name": "rtk-oss-aarch64-unknown-linux-gnu.tar.gz",
           "size": "5.4 MB",
-          "downloads": 189,
+          "downloads": 237,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-aarch64-unknown-linux-gnu.tar.gz",
           "sha256": null
         },
         {
           "name": "rtk-oss-aarch64-unknown-linux-musl.tar.gz",
           "size": "5.5 MB",
-          "downloads": 317,
+          "downloads": 374,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-aarch64-unknown-linux-musl.tar.gz",
           "sha256": null
         },
         {
           "name": "rtk-oss-x86_64-apple-darwin.tar.gz",
           "size": "5.6 MB",
-          "downloads": 329,
+          "downloads": 394,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-x86_64-apple-darwin.tar.gz",
           "sha256": null
         },
         {
           "name": "rtk-oss-x86_64-pc-windows-msvc.zip",
           "size": "5.9 MB",
-          "downloads": 3921,
+          "downloads": 4744,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-x86_64-pc-windows-msvc.zip",
           "sha256": null
         },
         {
           "name": "rtk-oss-x86_64-unknown-linux-musl.tar.gz",
           "size": "6.1 MB",
-          "downloads": 5726,
+          "downloads": 7495,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-x86_64-unknown-linux-musl.tar.gz",
           "sha256": null
         },
         {
           "name": "rtk-oss.aarch64.rpm",
           "size": "5.4 MB",
-          "downloads": 21,
+          "downloads": 23,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss.aarch64.rpm",
           "sha256": null
         },
         {
           "name": "rtk-oss.x86_64.rpm",
           "size": "6.1 MB",
-          "downloads": 21,
+          "downloads": 23,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss.x86_64.rpm",
           "sha256": null
         },
         {
           "name": "rtk-oss_1.4.0-1_amd64.deb",
           "size": "4.6 MB",
-          "downloads": 149,
+          "downloads": 183,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss_1.4.0-1_amd64.deb",
           "sha256": null
         },
         {
           "name": "rtk-oss_1.4.0-1_arm64.deb",
           "size": "3.9 MB",
-          "downloads": 36,
+          "downloads": 41,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss_1.4.0-1_arm64.deb",
           "sha256": null
         },
         {
           "name": "rtk-oss_amd64.deb",
           "size": "4.6 MB",
-          "downloads": 32,
+          "downloads": 37,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss_amd64.deb",
           "sha256": null
         },
         {
           "name": "rtk-oss_arm64.deb",
           "size": "3.9 MB",
-          "downloads": 21,
+          "downloads": 23,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss_arm64.deb",
           "sha256": null
         },
         {
           "name": "rtk-proxy-aarch64-apple-darwin.tar.gz",
           "size": "7.2 MB",
-          "downloads": 934,
+          "downloads": 1114,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-proxy-aarch64-apple-darwin.tar.gz",
           "sha256": null
         },
         {
           "name": "rtk-proxy-aarch64-unknown-linux-gnu.tar.gz",
           "size": "7.8 MB",
-          "downloads": 38,
+          "downloads": 43,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-proxy-aarch64-unknown-linux-gnu.tar.gz",
           "sha256": null
         },
         {
           "name": "rtk-proxy-aarch64-unknown-linux-musl.tar.gz",
           "size": "7.9 MB",
-          "downloads": 54,
+          "downloads": 61,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-proxy-aarch64-unknown-linux-musl.tar.gz",
           "sha256": null
         },
         {
           "name": "rtk-proxy-x86_64-apple-darwin.tar.gz",
           "size": "7.4 MB",
-          "downloads": 95,
+          "downloads": 107,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-proxy-x86_64-apple-darwin.tar.gz",
           "sha256": null
         },
         {
           "name": "rtk-proxy-x86_64-pc-windows-msvc.zip",
           "size": "6.6 MB",
-          "downloads": 1573,
+          "downloads": 1845,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-proxy-x86_64-pc-windows-msvc.zip",
           "sha256": null
         },
         {
           "name": "rtk-proxy-x86_64-unknown-linux-musl.tar.gz",
           "size": "8.3 MB",
-          "downloads": 1010,
+          "downloads": 1219,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-proxy-x86_64-unknown-linux-musl.tar.gz",
           "sha256": null
         },
         {
           "name": "rtk-x86_64-apple-darwin.tar.gz",
           "size": "6.7 MB",
-          "downloads": 818,
+          "downloads": 948,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-x86_64-apple-darwin.tar.gz",
           "sha256": null
         },
         {
           "name": "rtk-x86_64-pc-windows-msvc.zip",
           "size": "7.1 MB",
-          "downloads": 23016,
+          "downloads": 26696,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-x86_64-pc-windows-msvc.zip",
           "sha256": null
         },
         {
           "name": "rtk-x86_64-unknown-linux-musl.tar.gz",
           "size": "7.3 MB",
-          "downloads": 45575,
+          "downloads": 56797,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-x86_64-unknown-linux-musl.tar.gz",
           "sha256": null
         },
         {
           "name": "rtk.aarch64.rpm",
           "size": "6.4 MB",
-          "downloads": 18,
+          "downloads": 20,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk.aarch64.rpm",
           "sha256": null
         },
         {
           "name": "rtk.x86_64.rpm",
           "size": "7.2 MB",
-          "downloads": 29,
+          "downloads": 33,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk.x86_64.rpm",
           "sha256": null
         },
         {
           "name": "rtk_1.4.0-1_amd64.deb",
           "size": "5.4 MB",
-          "downloads": 143,
+          "downloads": 161,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk_1.4.0-1_amd64.deb",
           "sha256": null
         },
         {
           "name": "rtk_1.4.0-1_arm64.deb",
           "size": "4.6 MB",
-          "downloads": 28,
+          "downloads": 31,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk_1.4.0-1_arm64.deb",
           "sha256": null
         },
         {
           "name": "rtk_amd64.deb",
           "size": "5.4 MB",
-          "downloads": 184,
+          "downloads": 211,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk_amd64.deb",
           "sha256": null
         },
         {
           "name": "rtk_arm64.deb",
           "size": "4.6 MB",
-          "downloads": 35,
+          "downloads": 43,
           "official_url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk_arm64.deb",
           "sha256": null
         }
@@ -689,7 +689,7 @@
         {
           "name": "career-ops-sbom.spdx.json",
           "size": "0.7 MB",
-          "downloads": 66,
+          "downloads": 71,
           "official_url": "https://github.com/career-ops-hq/career-ops/releases/download/career-ops-v2.0.0/career-ops-sbom.spdx.json",
           "sha256": null
         }
@@ -707,7 +707,7 @@
         {
           "name": "redis-full-8.12.2.tar.gz",
           "size": "23.2 MB",
-          "downloads": 2014,
+          "downloads": 2217,
           "official_url": "https://github.com/redis/redis/releases/download/8.12.2/redis-full-8.12.2.tar.gz",
           "sha256": null
         }
@@ -725,56 +725,56 @@
         {
           "name": "checksums.txt",
           "size": "0.0 MB",
-          "downloads": 1016,
+          "downloads": 1074,
           "official_url": "https://github.com/usememos/memos/releases/download/26.11.3/checksums.txt",
           "sha256": null
         },
         {
           "name": "memos_26.11.3_darwin_amd64.tar.gz",
           "size": "25.3 MB",
-          "downloads": 237,
+          "downloads": 241,
           "official_url": "https://github.com/usememos/memos/releases/download/26.11.3/memos_26.11.3_darwin_amd64.tar.gz",
           "sha256": null
         },
         {
           "name": "memos_26.11.3_darwin_arm64.tar.gz",
           "size": "24.0 MB",
-          "downloads": 631,
+          "downloads": 652,
           "official_url": "https://github.com/usememos/memos/releases/download/26.11.3/memos_26.11.3_darwin_arm64.tar.gz",
           "sha256": null
         },
         {
           "name": "memos_26.11.3_linux_amd64.tar.gz",
           "size": "24.9 MB",
-          "downloads": 4099,
+          "downloads": 4506,
           "official_url": "https://github.com/usememos/memos/releases/download/26.11.3/memos_26.11.3_linux_amd64.tar.gz",
           "sha256": null
         },
         {
           "name": "memos_26.11.3_linux_arm64.tar.gz",
           "size": "22.9 MB",
-          "downloads": 1304,
+          "downloads": 1343,
           "official_url": "https://github.com/usememos/memos/releases/download/26.11.3/memos_26.11.3_linux_arm64.tar.gz",
           "sha256": null
         },
         {
           "name": "memos_26.11.3_linux_armv7.tar.gz",
           "size": "23.3 MB",
-          "downloads": 263,
+          "downloads": 276,
           "official_url": "https://github.com/usememos/memos/releases/download/26.11.3/memos_26.11.3_linux_armv7.tar.gz",
           "sha256": null
         },
         {
           "name": "memos_26.11.3_windows_amd64.zip",
           "size": "25.3 MB",
-          "downloads": 1845,
+          "downloads": 1916,
           "official_url": "https://github.com/usememos/memos/releases/download/26.11.3/memos_26.11.3_windows_amd64.zip",
           "sha256": null
         },
         {
           "name": "memos_26.11.3_windows_arm64.zip",
           "size": "22.9 MB",
-          "downloads": 244,
+          "downloads": 248,
           "official_url": "https://github.com/usememos/memos/releases/download/26.11.3/memos_26.11.3_windows_arm64.zip",
           "sha256": null
         }
@@ -807,77 +807,77 @@
         {
           "name": "jan-cargo-vendor-v0.8.8.tar.gz",
           "size": "170.8 MB",
-          "downloads": 1000,
+          "downloads": 1016,
           "official_url": "https://github.com/janhq/jan/releases/download/v0.8.8/jan-cargo-vendor-v0.8.8.tar.gz",
           "sha256": null
         },
         {
           "name": "jan-dependency-tarballs-v0.8.8.sha256",
           "size": "0.0 MB",
-          "downloads": 1453,
+          "downloads": 1514,
           "official_url": "https://github.com/janhq/jan/releases/download/v0.8.8/jan-dependency-tarballs-v0.8.8.sha256",
           "sha256": null
         },
         {
           "name": "jan-mac-universal-0.8.8.zip",
           "size": "110.3 MB",
-          "downloads": 91821,
+          "downloads": 93291,
           "official_url": "https://github.com/janhq/jan/releases/download/v0.8.8/jan-mac-universal-0.8.8.zip",
           "sha256": null
         },
         {
           "name": "jan-yarn-cache-v0.8.8.tar.gz",
           "size": "189.5 MB",
-          "downloads": 597,
+          "downloads": 611,
           "official_url": "https://github.com/janhq/jan/releases/download/v0.8.8/jan-yarn-cache-v0.8.8.tar.gz",
           "sha256": null
         },
         {
           "name": "Jan.app.tar.gz",
           "size": "113.4 MB",
-          "downloads": 6507,
+          "downloads": 6554,
           "official_url": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan.app.tar.gz",
           "sha256": null
         },
         {
           "name": "Jan_0.8.8_amd64.AppImage",
           "size": "679.7 MB",
-          "downloads": 14368,
+          "downloads": 14587,
           "official_url": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_amd64.AppImage",
           "sha256": null
         },
         {
           "name": "Jan_0.8.8_amd64.deb",
           "size": "1013.5 MB",
-          "downloads": 10357,
+          "downloads": 10512,
           "official_url": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_amd64.deb",
           "sha256": null
         },
         {
           "name": "Jan_0.8.8_arm64-setup.exe",
           "size": "320.0 MB",
-          "downloads": 4312,
+          "downloads": 4374,
           "official_url": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_arm64-setup.exe",
           "sha256": null
         },
         {
           "name": "Jan_0.8.8_universal.dmg",
           "size": "110.5 MB",
-          "downloads": 22725,
+          "downloads": 23253,
           "official_url": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_universal.dmg",
           "sha256": null
         },
         {
           "name": "Jan_0.8.8_x64-setup.exe",
           "size": "545.2 MB",
-          "downloads": 131048,
+          "downloads": 133299,
           "official_url": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_x64-setup.exe",
           "sha256": null
         },
         {
           "name": "latest.json",
           "size": "0.0 MB",
-          "downloads": 673333,
+          "downloads": 701464,
           "official_url": "https://github.com/janhq/jan/releases/download/v0.8.8/latest.json",
           "sha256": null
         }
@@ -885,7 +885,7 @@
     },
     {
       "repo": "langchain-ai/langgraph",
-      "tag": "1.3.5",
+      "tag": "1.3.6",
       "assets": []
     },
     {
@@ -895,7 +895,7 @@
         {
           "name": "payload-sboms-3.97.0.zip",
           "size": "1.6 MB",
-          "downloads": 14,
+          "downloads": 15,
           "official_url": "https://github.com/payloadcms/payload/releases/download/v3.97.0/payload-sboms-3.97.0.zip",
           "sha256": null
         }
@@ -913,7 +913,7 @@
     },
     {
       "repo": "gitroomhq/postiz-app",
-      "tag": "v2.30.0",
+      "tag": "v2.30.1",
       "assets": []
     },
     {
@@ -923,7 +923,7 @@
         {
           "name": "maigret_standalone.exe",
           "size": "50.9 MB",
-          "downloads": 4419,
+          "downloads": 4590,
           "official_url": "https://github.com/soxoj/maigret/releases/download/v0.6.7/maigret_standalone.exe",
           "sha256": null
         }
@@ -936,274 +936,322 @@
         {
           "name": "codew-android-arm64",
           "size": "136.3 MB",
-          "downloads": 92,
+          "downloads": 93,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codew-android-arm64",
           "sha256": null
         },
         {
           "name": "codew-linux-arm64",
           "size": "131.1 MB",
-          "downloads": 201,
+          "downloads": 244,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codew-linux-arm64",
           "sha256": null
         },
         {
           "name": "codew-linux-x64",
           "size": "160.7 MB",
-          "downloads": 1702,
+          "downloads": 1807,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codew-linux-x64",
           "sha256": null
         },
         {
           "name": "codew-macos-arm64",
           "size": "131.9 MB",
-          "downloads": 749,
+          "downloads": 801,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codew-macos-arm64",
           "sha256": null
         },
         {
           "name": "codew-macos-x64",
           "size": "148.6 MB",
-          "downloads": 128,
+          "downloads": 133,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codew-macos-x64",
           "sha256": null
         },
         {
           "name": "codew-ohos-arm64",
           "size": "135.4 MB",
-          "downloads": 59,
+          "downloads": 61,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codew-ohos-arm64",
           "sha256": null
         },
         {
           "name": "codew-windows-arm64.exe",
           "size": "161.9 MB",
-          "downloads": 90,
+          "downloads": 94,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codew-windows-arm64.exe",
           "sha256": null
         },
         {
           "name": "codew-windows-x64.exe",
           "size": "203.2 MB",
-          "downloads": 2251,
+          "downloads": 2384,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codew-windows-x64.exe",
           "sha256": null
         },
         {
           "name": "codewhale-android-arm64",
           "size": "136.3 MB",
-          "downloads": 86,
+          "downloads": 87,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-android-arm64",
           "sha256": null
         },
         {
           "name": "codewhale-android-arm64.tar.gz",
           "size": "127.4 MB",
-          "downloads": 94,
+          "downloads": 96,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-android-arm64.tar.gz",
           "sha256": null
         },
         {
           "name": "codewhale-artifacts-sha256.txt",
           "size": "0.0 MB",
-          "downloads": 5477,
+          "downloads": 5857,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-artifacts-sha256.txt",
           "sha256": null
         },
         {
           "name": "codewhale-artifacts-sha256.txt.sig",
           "size": "0.0 MB",
-          "downloads": 66,
+          "downloads": 68,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-artifacts-sha256.txt.sig",
           "sha256": null
         },
         {
           "name": "codewhale-bundles-sha256.txt",
           "size": "0.0 MB",
-          "downloads": 86,
+          "downloads": 89,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-bundles-sha256.txt",
           "sha256": null
         },
         {
           "name": "codewhale-linux-arm64",
           "size": "131.1 MB",
-          "downloads": 307,
+          "downloads": 333,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-linux-arm64",
           "sha256": null
         },
         {
           "name": "codewhale-linux-arm64.tar.gz",
           "size": "126.8 MB",
-          "downloads": 63,
+          "downloads": 71,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-linux-arm64.tar.gz",
           "sha256": null
         },
         {
           "name": "codewhale-linux-x64",
           "size": "160.7 MB",
-          "downloads": 3187,
+          "downloads": 3363,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-linux-x64",
           "sha256": null
         },
         {
           "name": "codewhale-linux-x64.tar.gz",
           "size": "137.8 MB",
-          "downloads": 176,
+          "downloads": 200,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-linux-x64.tar.gz",
           "sha256": null
         },
         {
           "name": "codewhale-macos-arm64",
           "size": "131.9 MB",
-          "downloads": 1013,
+          "downloads": 1074,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-macos-arm64",
           "sha256": null
         },
         {
           "name": "codewhale-macos-arm64.tar.gz",
           "size": "124.2 MB",
-          "downloads": 89,
+          "downloads": 106,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-macos-arm64.tar.gz",
           "sha256": null
         },
         {
           "name": "codewhale-macos-x64",
           "size": "148.6 MB",
-          "downloads": 160,
+          "downloads": 166,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-macos-x64",
           "sha256": null
         },
         {
           "name": "codewhale-macos-x64.tar.gz",
           "size": "133.1 MB",
-          "downloads": 62,
+          "downloads": 68,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-macos-x64.tar.gz",
           "sha256": null
         },
         {
           "name": "codewhale-ohos-arm64",
           "size": "135.4 MB",
-          "downloads": 50,
+          "downloads": 52,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-ohos-arm64",
           "sha256": null
         },
         {
           "name": "codewhale-ohos-arm64.tar.gz",
           "size": "126.4 MB",
-          "downloads": 47,
+          "downloads": 48,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-ohos-arm64.tar.gz",
           "sha256": null
         },
         {
           "name": "codewhale-tui-android-arm64",
           "size": "136.3 MB",
-          "downloads": 48,
+          "downloads": 49,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-tui-android-arm64",
           "sha256": null
         },
         {
           "name": "codewhale-tui-linux-arm64",
           "size": "131.1 MB",
-          "downloads": 58,
+          "downloads": 60,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-tui-linux-arm64",
           "sha256": null
         },
         {
           "name": "codewhale-tui-linux-x64",
           "size": "160.7 MB",
-          "downloads": 170,
+          "downloads": 176,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-tui-linux-x64",
           "sha256": null
         },
         {
           "name": "codewhale-tui-macos-arm64",
           "size": "131.9 MB",
-          "downloads": 55,
+          "downloads": 59,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-tui-macos-arm64",
           "sha256": null
         },
         {
           "name": "codewhale-tui-macos-x64",
           "size": "148.6 MB",
-          "downloads": 50,
+          "downloads": 53,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-tui-macos-x64",
           "sha256": null
         },
         {
           "name": "codewhale-tui-ohos-arm64",
           "size": "135.4 MB",
-          "downloads": 44,
+          "downloads": 45,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-tui-ohos-arm64",
           "sha256": null
         },
         {
           "name": "codewhale-tui-windows-arm64.exe",
           "size": "161.9 MB",
-          "downloads": 51,
+          "downloads": 54,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-tui-windows-arm64.exe",
           "sha256": null
         },
         {
           "name": "codewhale-tui-windows-x64.exe",
           "size": "203.2 MB",
-          "downloads": 780,
+          "downloads": 839,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-tui-windows-x64.exe",
           "sha256": null
         },
         {
           "name": "codewhale-windows-arm64-portable.zip",
           "size": "135.5 MB",
-          "downloads": 149,
+          "downloads": 171,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-windows-arm64-portable.zip",
           "sha256": null
         },
         {
           "name": "codewhale-windows-arm64.exe",
           "size": "161.9 MB",
-          "downloads": 55,
+          "downloads": 57,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-windows-arm64.exe",
           "sha256": null
         },
         {
           "name": "codewhale-windows-arm64.zip",
           "size": "135.5 MB",
-          "downloads": 53,
+          "downloads": 57,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-windows-arm64.zip",
           "sha256": null
         },
         {
           "name": "codewhale-windows-x64-portable.zip",
           "size": "145.4 MB",
-          "downloads": 552,
+          "downloads": 593,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-windows-x64-portable.zip",
           "sha256": null
         },
         {
           "name": "codewhale-windows-x64.exe",
           "size": "203.2 MB",
-          "downloads": 2726,
+          "downloads": 2894,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-windows-x64.exe",
           "sha256": null
         },
         {
           "name": "codewhale-windows-x64.zip",
           "size": "145.4 MB",
-          "downloads": 299,
+          "downloads": 333,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-windows-x64.zip",
           "sha256": null
         },
         {
           "name": "codewhale.bat",
           "size": "0.0 MB",
-          "downloads": 49,
+          "downloads": 54,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale.bat",
           "sha256": null
         },
         {
           "name": "CodeWhaleSetup.exe",
           "size": "72.2 MB",
-          "downloads": 183,
+          "downloads": 199,
           "official_url": "https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/CodeWhaleSetup.exe",
+          "sha256": null
+        }
+      ]
+    },
+    {
+      "repo": "walidboulanouar/freefall",
+      "tag": "v0.3.0",
+      "assets": [
+        {
+          "name": "Freefall-linux-x86_64.AppImage",
+          "size": "74.0 MB",
+          "downloads": 11531,
+          "official_url": "https://github.com/walidboulanouar/freefall/releases/download/v0.3.0/Freefall-linux-x86_64.AppImage",
+          "sha256": null
+        },
+        {
+          "name": "Freefall-macOS.dmg",
+          "size": "139.9 MB",
+          "downloads": 105542,
+          "official_url": "https://github.com/walidboulanouar/freefall/releases/download/v0.3.0/Freefall-macOS.dmg",
+          "sha256": null
+        },
+        {
+          "name": "freefall-sbom.spdx.json",
+          "size": "0.1 MB",
+          "downloads": 1951,
+          "official_url": "https://github.com/walidboulanouar/freefall/releases/download/v0.3.0/freefall-sbom.spdx.json",
+          "sha256": null
+        },
+        {
+          "name": "Freefall-windows-x64.msi",
+          "size": "29.5 MB",
+          "downloads": 109151,
+          "official_url": "https://github.com/walidboulanouar/freefall/releases/download/v0.3.0/Freefall-windows-x64.msi",
+          "sha256": null
+        },
+        {
+          "name": "freefall.rb",
+          "size": "0.0 MB",
+          "downloads": 1006,
+          "official_url": "https://github.com/walidboulanouar/freefall/releases/download/v0.3.0/freefall.rb",
+          "sha256": null
+        },
+        {
+          "name": "SHA256SUMS",
+          "size": "0.0 MB",
+          "downloads": 63490,
+          "official_url": "https://github.com/walidboulanouar/freefall/releases/download/v0.3.0/SHA256SUMS",
           "sha256": null
         }
       ]
@@ -1215,126 +1263,43 @@
         {
           "name": "Openscreen-Linux-1.5.0.AppImage",
           "size": "320.1 MB",
-          "downloads": 3913,
+          "downloads": 3945,
           "official_url": "https://github.com/siddharthvaddem/openscreen/releases/download/v1.5.0/Openscreen-Linux-1.5.0.AppImage",
           "sha256": null
         },
         {
           "name": "Openscreen-Linux-1.5.0.deb",
           "size": "254.2 MB",
-          "downloads": 1699,
+          "downloads": 1705,
           "official_url": "https://github.com/siddharthvaddem/openscreen/releases/download/v1.5.0/Openscreen-Linux-1.5.0.deb",
           "sha256": null
         },
         {
           "name": "Openscreen-Linux-1.5.0.pacman",
           "size": "222.5 MB",
-          "downloads": 649,
+          "downloads": 654,
           "official_url": "https://github.com/siddharthvaddem/openscreen/releases/download/v1.5.0/Openscreen-Linux-1.5.0.pacman",
           "sha256": null
         },
         {
           "name": "Openscreen-Mac-arm64-.dmg",
           "size": "287.9 MB",
-          "downloads": 16341,
+          "downloads": 16371,
           "official_url": "https://github.com/siddharthvaddem/openscreen/releases/download/v1.5.0/Openscreen-Mac-arm64-.dmg",
           "sha256": null
         },
         {
           "name": "Openscreen-Mac-x64-.dmg",
           "size": "293.3 MB",
-          "downloads": 2981,
+          "downloads": 2993,
           "official_url": "https://github.com/siddharthvaddem/openscreen/releases/download/v1.5.0/Openscreen-Mac-x64-.dmg",
           "sha256": null
         },
         {
           "name": "Openscreen.Setup.1.5.0.exe",
           "size": "270.8 MB",
-          "downloads": 33311,
+          "downloads": 33376,
           "official_url": "https://github.com/siddharthvaddem/openscreen/releases/download/v1.5.0/Openscreen.Setup.1.5.0.exe",
-          "sha256": null
-        }
-      ]
-    },
-    {
-      "repo": "spacedriveapp/spacedrive",
-      "tag": "0.4.3",
-      "assets": [
-        {
-          "name": "Spacedrive-darwin-aarch64.dmg",
-          "size": "79.9 MB",
-          "downloads": 102487,
-          "official_url": "https://github.com/spacedriveapp/spacedrive/releases/download/0.4.3/Spacedrive-darwin-aarch64.dmg",
-          "sha256": null
-        },
-        {
-          "name": "Spacedrive-darwin-x86_64.dmg",
-          "size": "85.7 MB",
-          "downloads": 17833,
-          "official_url": "https://github.com/spacedriveapp/spacedrive/releases/download/0.4.3/Spacedrive-darwin-x86_64.dmg",
-          "sha256": null
-        },
-        {
-          "name": "Spacedrive-frontend-linux-x86_64.tar.xz",
-          "size": "13.2 MB",
-          "downloads": 1836,
-          "official_url": "https://github.com/spacedriveapp/spacedrive/releases/download/0.4.3/Spacedrive-frontend-linux-x86_64.tar.xz",
-          "sha256": null
-        },
-        {
-          "name": "Spacedrive-linux-x86_64.deb",
-          "size": "85.4 MB",
-          "downloads": 25702,
-          "official_url": "https://github.com/spacedriveapp/spacedrive/releases/download/0.4.3/Spacedrive-linux-x86_64.deb",
-          "sha256": null
-        },
-        {
-          "name": "Spacedrive-Updater-darwin-aarch64.tar.gz",
-          "size": "78.9 MB",
-          "downloads": 2443,
-          "official_url": "https://github.com/spacedriveapp/spacedrive/releases/download/0.4.3/Spacedrive-Updater-darwin-aarch64.tar.gz",
-          "sha256": null
-        },
-        {
-          "name": "Spacedrive-Updater-darwin-aarch64.tar.gz.sig",
-          "size": "0.0 MB",
-          "downloads": 21770,
-          "official_url": "https://github.com/spacedriveapp/spacedrive/releases/download/0.4.3/Spacedrive-Updater-darwin-aarch64.tar.gz.sig",
-          "sha256": null
-        },
-        {
-          "name": "Spacedrive-Updater-darwin-x86_64.tar.gz",
-          "size": "84.9 MB",
-          "downloads": 1198,
-          "official_url": "https://github.com/spacedriveapp/spacedrive/releases/download/0.4.3/Spacedrive-Updater-darwin-x86_64.tar.gz",
-          "sha256": null
-        },
-        {
-          "name": "Spacedrive-Updater-darwin-x86_64.tar.gz.sig",
-          "size": "0.0 MB",
-          "downloads": 3418,
-          "official_url": "https://github.com/spacedriveapp/spacedrive/releases/download/0.4.3/Spacedrive-Updater-darwin-x86_64.tar.gz.sig",
-          "sha256": null
-        },
-        {
-          "name": "Spacedrive-Updater-windows-x86_64.zip",
-          "size": "85.3 MB",
-          "downloads": 8333,
-          "official_url": "https://github.com/spacedriveapp/spacedrive/releases/download/0.4.3/Spacedrive-Updater-windows-x86_64.zip",
-          "sha256": null
-        },
-        {
-          "name": "Spacedrive-Updater-windows-x86_64.zip.sig",
-          "size": "0.0 MB",
-          "downloads": 49465,
-          "official_url": "https://github.com/spacedriveapp/spacedrive/releases/download/0.4.3/Spacedrive-Updater-windows-x86_64.zip.sig",
-          "sha256": null
-        },
-        {
-          "name": "Spacedrive-windows-x86_64.msi",
-          "size": "86.9 MB",
-          "downloads": 38106,
-          "official_url": "https://github.com/spacedriveapp/spacedrive/releases/download/0.4.3/Spacedrive-windows-x86_64.msi",
           "sha256": null
         }
       ]
