@@ -24,7 +24,7 @@ Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Lin
 
 ## Install
 
-> **Security:** the only official downloads are the release assets at [https://github.com/walidboulanouar/freefall/releases](https://github.com/walidboulanouar/freefall/releases) and the one-line installer from [https://walidboulanouar.github.io/freefall](https://walidboulanouar.github.io/freefall/) (the `install.sh` command below) or [freefall.run](https://freefall.run). Check each download against the release's `SHA256SUMS` before you install it. Copies of this README elsewhere may point to other files: report a look-alike repo or site in [an issue](https://github.com/walidboulanouar/freefall/issues).
+> **Security, official downloads:** the only official downloads are the release assets at [https://github.com/walidboulanouar/freefall/releases](https://github.com/walidboulanouar/freefall/releases), the one-line installer from [https://walidboulanouar.github.io/freefall](https://walidboulanouar.github.io/freefall/) (the `install.sh` command below) or [freefall.run](https://freefall.run), and the other install commands in this README. Other repos or sites that use the Freefall name are not maintained by us. Every release file is built in CI and comes with `SHA256SUMS` and an SBOM: check each download against the release's `SHA256SUMS` before you install it ([how](#check-a-download)). Copies of this README elsewhere may point to other files: report a look-alike repo or site in [an issue](https://github.com/walidboulanouar/freefall/issues).
 
 Version 0.3.0 (17 Dec 2026) ships for Mac, Windows and Linux. Mac: macOS 14 or later on Apple silicon; Intel Macs are not supported ([see below](#intel-mac)). Windows and Linux are in preview: a Windows MSI (not signed yet) and a Linux AppImage are on the [releases page](https://github.com/walidboulanouar/freefall/releases/latest).
 
@@ -66,6 +66,26 @@ open app/build/Freefall.app
 2. Open System Settings > Privacy & Security and click **Open Anyway** (on macOS 14 you can instead right-click the app and choose **Open**).
 
 Once is enough. The one-line installer skips this step: it checks the download against the release's `SHA256SUMS` first and only then clears the quarantine flag on Freefall.app.
+
+### Check a download
+
+Every file on the [releases page](https://github.com/walidboulanouar/freefall/releases) is built from the tagged source by the release workflow (`.github/workflows/release.yml`) on GitHub Actions. Each release also has `SHA256SUMS` (the SHA-256 of every file), `freefall-sbom.spdx.json` (an SPDX list of the dependencies) and a signed build provenance attestation for each file. The installers themselves are not code signed yet: the Mac app is ad-hoc signed (no Apple Developer ID, not notarized), and the Windows MSI and the Linux AppImage are unsigned.
+
+The one-line installer checks `SHA256SUMS` for you. For a file you downloaded yourself, download `SHA256SUMS` from the same release on the releases page into the same folder, then run:
+
+```bash
+shasum -a 256 -c --ignore-missing SHA256SUMS     # macOS: prints "Freefall-macOS.dmg: OK"
+sha256sum -c --ignore-missing SHA256SUMS         # Linux: prints "Freefall-linux-x86_64.AppImage: OK"
+```
+
+On Windows, in PowerShell, the hash from the first command must be the one on the line the second prints (upper or lower case does not matter):
+
+```powershell
+(Get-FileHash Freefall-windows-x64.msi -Algorithm SHA256).Hash
+Select-String -Path SHA256SUMS -Pattern Freefall-windows-x64.msi -SimpleMatch
+```
+
+`FAILED`, a different hash or no line for the file means it is not the file we released: delete it. With the [GitHub CLI](https://cli.github.com/) you can also check where a file was built: `gh attestation verify Freefall-macOS.dmg --repo walidboulanouar/freefall` passes only for a file built by this repository's workflows.
 
 The app starts its own brain. Before you pick anything, **See it work first** on the first page runs "scroll down" as a dry run: no model, no key, no permission; nothing is captured and nothing leaves your Mac. Onboarding then asks for three permissions, lets you pick a model and paste its key (saved in your login Keychain), tells you plainly what it will send and to whom (see [What leaves your computer](#what-leaves-your-computer)), then runs a **dry run**: Freefall plans steps on your real screen and shows where it would act, and clicks nothing. No key yet? Pick **Demo**, a scripted model that needs no key and no network.
 
@@ -185,6 +205,8 @@ For the command line only, grant Screen Recording, Accessibility and Input Monit
 ```bash
 freefall doctor
 ```
+
+For a local Ollama model, `doctor` also tells you when the server lists other models but omits your configured model. Use `ollama list` to check the model name and tag.
 
 Dry run on your real screen. It prints the commands and the OS events they would cause, and injects nothing:
 
@@ -521,7 +543,7 @@ A local model keeps it all on your Mac. Settings > Privacy switches between the 
 Freefall acts for you and stays out of your way, and you can always stop it:
 
 - **Background by default in the app.** It acts in your apps while your pointer stays put. Dry-run (plans, posts nothing) and Drive (real mouse and keyboard, its own opt-in in Settings) are one click away. The command line stays dry-run unless you pass `--live` and confirm.
-- **Asks only before what you cannot undo.** Sending a message or email, deleting, purchases and payments, and entering credentials ask first, and so do quitting an app and closing a window or tab. Settings > Safety turns these confirmations off; quitting an app and closing a window or tab still ask.
+- **Asks only before what you cannot undo.** Sending a message or email, deleting, purchases and payments, and entering credentials ask first, and so do quitting an app and closing a window or tab. Settings > Safety turns these confirmations off; logins, signatures and payments still always ask, and so do the keyboard shortcuts that quit an app or close a window or tab (Cmd+Q and Cmd+W; on Windows and Linux Alt+F4, Ctrl+F4, Ctrl+W and Ctrl+Q). The always-ask rule for logins, signatures and payments shipped in v0.3.1 (23 Dec 2026).
 - **Esc twice stops everything.** Press it twice within one second; held keys are released. `--live` refuses to start if it cannot listen for this.
 - **Your input wins.** In the CLI and in the app's Drive and Dry-run modes, moving the mouse or typing stops the agent. In Background mode you keep working in other apps while it acts, and Esc twice still stops it. With a gamepad, head pointer or other assistive pointer, set Settings > Safety > Pointer tolerance to Assistive: pointer drift no longer counts as taking over, while a deliberate move, a click or a key still does.
 - **Passwords stay out.** Password and secure field values are never read or sent. The Mac app and the Windows and Linux X11 clients black out the visible part of password manager desktop apps (1Password, Bitwarden, KeePassXC, Dashlane, LastPass, Proton Pass, Keychain Access and the system password windows) in the frames they send, unless you turn that off. Browser extension popups and Linux Wayland are not covered.
@@ -556,7 +578,7 @@ Replace the example URL with your gateway URL; for a gateway on another host, us
 
 **The app says it cannot find its brain.** Run `make app` in the Freefall folder (it records where the brain lives), then click Retry. `make doctor` explains anything else that is missing.
 
-**Windows or Linux?** Yes, in preview. Next to the Mac app, v0.3.0 ships a Windows installer (an MSI, not signed yet) and a Linux AppImage (X11 and Wayland), on the [releases page](https://github.com/walidboulanouar/freefall/releases/latest). On both, nothing is captured or sent before you agree to the services named. Both still need more testing on real machines, so expect rough edges and please report what you find.
+**Windows or Linux?** Yes, in preview. Next to the Mac app, v0.3.1 ships a Windows installer (an MSI, not signed yet) and a Linux AppImage (X11 and Wayland), on the [releases page](https://github.com/walidboulanouar/freefall/releases/latest). On both, nothing is captured or sent before you agree to the services named. Both still need more testing on real machines, so expect rough edges and please report what you find.
 
 <a id="intel-mac"></a>**Intel Mac?** Not supported, and not tested; Freefall says so plainly instead of failing. `Freefall-macOS.dmg` is built for Apple silicon only. A source install (`make app`) stops at the `cryptography` package: since version 49 it ships no ready-made wheel for Intel Macs, so pip builds it, which needs a Rust toolchain and OpenSSL 3 (macOS only has LibreSSL). Freefall does not pin an older `cryptography` because those versions have known security advisories. To try anyway, at your own risk: install Rust with [rustup](https://rustup.rs) and OpenSSL 3 (for example Homebrew's `openssl@3` formula), then run `export OPENSSL_DIR="$(brew --prefix openssl@3)"` and `make app` (the [cryptography install docs](https://cryptography.io/en/latest/installation/#building-cryptography-on-macos) have the details). Other parts may still not work on an Intel Mac.
 
