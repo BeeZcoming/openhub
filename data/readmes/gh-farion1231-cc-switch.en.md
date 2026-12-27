@@ -90,6 +90,11 @@ The platform also supports enterprise-grade concurrency, a dedicated admin conso
 </tr>
 
 <tr>
+<td width="180"><a href="https://www.layso.ai/?aff=ccswitch"><img src="assets/partners/logos/layso-banner.png" alt="LAYSO AI" width="150"></a></td>
+<td>Thanks to LAYSO AI for sponsoring this project! LAYSO AI is a highly stable, cost-effective AI API provider supporting 100+ mainstream AI models, including Claude Code, Codex, Gemini, DeepSeek, Kimi, and GLM. GPT starts at a 0.025x multiplier, Chinese models start at 25% of the official price, and GPT context carries no extra 2x billing. Enterprise dedicated lines, smart routing, and invoicing are also available. LAYSO AI offers an exclusive benefit for CC Switch users: register via <a href="https://www.layso.ai/?aff=ccswitch">this link</a> and enter promo code <strong>"ccswitch"</strong> when paying for your first top-up, and new users get 10% off!</td>
+</tr>
+
+<tr>
 <td width="180"><a href="https://modelgo.ai/?utm_source=cc-switch&utm_medium=sponsorship&utm_content=readme&campaign_id=cc-switch&ad_group_id=readme"><img src="assets/partners/logos/modelgo-banner.svg" alt="ModelGo" width="150"></a></td>
 <td>Thanks to ModelGo for sponsoring this project! ModelGo is a one-stop AI model aggregation platform. A single API key gives you access to Claude, GPT, Gemini, DeepSeek, and other popular models, as well as image, speech, and video models. It is compatible with the OpenAI and Anthropic protocols and plugs seamlessly into tools such as Claude Code, Codex, and Cursor. The platform offers 99.99% service availability and 24/7 technical support. Every call's cost is itemized, with a visual dashboard plus budget and spending-limit management. 🎁 Register via <a href="https://modelgo.ai/?utm_source=cc-switch&utm_medium=sponsorship&utm_content=readme&campaign_id=cc-switch&ad_group_id=readme">this link</a> to get 50% off the latest DeepSeek V4.1 Flash (1214 release), plus a bonus of up to $25 on your first top-up!</td>
 </tr>
@@ -271,7 +276,7 @@ AI coding tools like Claude Code, Codex, and Gemini CLI each have their own conf
 
 ### Windows Users
 
-Download the latest `CC-Switch-v{version}-Windows.msi` installer or `CC-Switch-v{version}-Windows-Portable.zip` portable version from the [Releases](../../releases) page. On Windows on ARM, download `CC-Switch-v{version}-Windows-arm64.msi` or `CC-Switch-v{version}-Windows-arm64-Portable.zip`.
+Download the latest `CC-Switch-v{version}-Windows.msi` installer or `CC-Switch-v{version}-Windows-Portable.zip` portable version from the [Releases](https://github.com/farion1231/cc-switch/releases) page. On Windows on ARM, download `CC-Switch-v{version}-Windows-arm64.msi` or `CC-Switch-v{version}-Windows-arm64-Portable.zip`.
 
 ### macOS Users
 
@@ -289,7 +294,7 @@ brew upgrade --cask cc-switch
 
 **Method 2: Manual Download**
 
-Download `CC-Switch-v{version}-macOS.dmg` (recommended) or `.zip` from the [Releases](../../releases) page. It's a Universal build that runs natively on both Apple Silicon and Intel Macs.
+Download `CC-Switch-v{version}-macOS.dmg` (recommended) or `.zip` from the [Releases](https://github.com/farion1231/cc-switch/releases) page. It's a Universal build that runs natively on both Apple Silicon and Intel Macs.
 
 > **Note**: CC Switch for macOS is code-signed and notarized by Apple. You can install and open it directly.
 
@@ -303,7 +308,7 @@ paru -S cc-switch-bin
 
 ### Linux Users
 
-Download the latest Linux build from the [Releases](../../releases) page:
+Download the latest Linux build from the [Releases](https://github.com/farion1231/cc-switch/releases) page:
 
 - `CC-Switch-v{version}-Linux-x86_64.deb` / `-Linux-arm64.deb` (Debian/Ubuntu)
 - `CC-Switch-v{version}-Linux-x86_64.rpm` / `-Linux-arm64.rpm` (Fedora and other RPM distros that ship WebKitGTK 4.1)
