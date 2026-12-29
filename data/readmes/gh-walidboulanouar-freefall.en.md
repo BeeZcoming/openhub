@@ -41,7 +41,7 @@ Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Lin
 
 > **Security, official downloads:** the only official downloads are the release assets at [https://github.com/walidboulanouar/freefall/releases](https://github.com/walidboulanouar/freefall/releases), the one-line installer from [https://walidboulanouar.github.io/freefall](https://walidboulanouar.github.io/freefall/) (the `install.sh` command below) or [freefall.run](https://freefall.run), and the other install commands in this README. Other repos or sites that use the Freefall name are not maintained by us. Every release file is built in CI and comes with `SHA256SUMS` and an SBOM: check each download against the release's `SHA256SUMS` before you install it ([how](#check-a-download)). Copies of this README elsewhere may point to other files: report a look-alike repo or site in [an issue](https://github.com/walidboulanouar/freefall/issues).
 
-Version 0.3.0 (17 Dec 2026) ships for Mac, Windows and Linux. Mac: macOS 14 or later on Apple silicon; Intel Macs are not supported ([see below](#intel-mac)). Windows and Linux are in preview: a Windows MSI (not signed yet) and a Linux AppImage are on the [releases page](https://github.com/walidboulanouar/freefall/releases/latest).
+Version 0.4.0 (29 Dec 2026) ships for Mac, Windows and Linux. Mac: macOS 14 or later on Apple silicon; Intel Macs are not supported ([see below](#intel-mac)). Windows and Linux are in preview: a Windows MSI (not signed yet) and a Linux AppImage are on the [releases page](https://github.com/walidboulanouar/freefall/releases/latest).
 
 <p>
   <a href="https://github.com/walidboulanouar/freefall/releases/latest/download/Freefall-macOS.dmg"><img src="https://img.shields.io/badge/Download-Freefall%20for%20macOS-black?style=for-the-badge&logo=apple" alt="Download Freefall for macOS (DMG)"></a>
@@ -142,9 +142,11 @@ The Demo model never acts: it runs in Dry run and Guide only, and is refused in 
 
 **Windows x64 preview.** Download `Freefall-windows-x64.msi` from the [releases page](https://github.com/walidboulanouar/freefall/releases/latest) and run it. It is not signed yet, so Windows SmartScreen may stop it first: choose **More info**, then **Run anyway**. It installs into Program Files, puts its `bin` folder on PATH and adds **Freefall** to the Start menu, which starts the brain and asks for tasks. The commands below work in a terminal opened after the install (an older one still has the old PATH). Start with no other Freefall brain running: close the Start menu Freefall window and its "Freefall brain" window first.
 
-1. Run `freefall-brain.cmd --provider fake:demo --decider local` in the first terminal. Wait for `brain listening`.
+1. Run `freefall-brain --provider fake:demo --decider local` in the first terminal. Wait for `brain listening`.
 2. Run `freefall-windows --fake --text hi` in the second. Look for `ok=true` and a dry-run message. The `--fake` flag simulates the desktop.
 3. Run `freefall doctor` to check your keys and models, then press Ctrl+C in the first terminal to stop the brain.
+
+On Windows, the brain's config file (`~/.config/freefall/config.toml` elsewhere in this README) is `%USERPROFILE%\.config\freefall\config.toml` (the `.config` folder in your user folder). If the `.config\freefall` folder is missing, create it. API keys do not go in this file: set them in your user environment variables. The brain reads the file only when it starts, so after you change it, close the "Freefall brain" window and start Freefall again.
 
 **Python CLI.** With the Python CLI installed, run `freefall run --provider fake:demo --decider local --text hi`. If the demo's usual click falls outside the screenshot, it uses the center instead.
 
@@ -190,10 +192,11 @@ flowchart LR
   </picture>
 </p>
 
-- **Native macOS app.** A menu-bar app with push to talk (hold the talk shortcut, ⌃Space by default), an on-screen companion that shows where it is about to act, and four input modes: Dry-run, Background (works inside another app while your pointer stays put), Drive, and Guide (explains, points and draws, never acts). See [The macOS app](#the-macos-app).
+- **Native macOS app.** A menu-bar app with push to talk (hold the talk shortcut, ⌃Space by default), an on-screen companion that shows where it is about to act, and four input modes: Drive (the guided default once allowed on first run), Background (works inside another app while your pointer stays put), Dry-run, and Guide (explains, points and draws, never acts). See [The macOS app](#the-macos-app).
+- **Faster, reliable execution.** On macOS, Freefall checks each step right after it runs by default so fewer runs report done before the task is actually finished.
 - **Spoken replies, off by default.** Answers are written on screen. Turn on Speak replies (Settings > Voice) and every reply is spoken as it arrives, on your Mac with no key and no network. An OpenAI voice is optional. The talk shortcut (⌃Space by default) or Esc stops it at once.
-- **Any model.** One `vendor:model` string picks the planner: OpenAI, Anthropic, Gemini, OpenRouter, Ollama, LM Studio, vLLM or any OpenAI-compatible server. Or your ChatGPT plan, with no API key, through the Codex CLI you already signed in with. No vendor SDKs; every adapter is a thin HTTP client.
-- **The best model by default.** On first launch Freefall picks the best working model from the public benchmark ([BENCHMARKS.md](BENCHMARKS.md)), one that passed every safety check, and keeps that pick. A model you choose always wins.
+- **Any model, GPT-6.1 Terra by default.** The default planner is **GPT-6.1 Terra** (`openrouter:openai/gpt-6.1-terra`, or `openai:gpt-6.1-terra` with a direct OpenAI key). Switch anytime to **Claude Fable 5.2**, **Claude Opus 5.6**, **GPT-6.3 Astra**, **GPT-6 Luna**, Gemini, DeepSeek, Ollama, LM Studio, vLLM, any OpenAI-compatible server, or your ChatGPT plan through the Codex CLI. No vendor SDKs; every adapter is a thin HTTP client.
+- **Safe first-run model selection.** On first launch Freefall picks a working model that passed safety checks (GPT-6.1 Terra for OpenAI or OpenRouter keys), and keeps that pick. A model you choose always wins.
 - **Sign in with ChatGPT (Mac).** One click runs the Codex sign-in and switches to your ChatGPT plan, with the usual disclosure first.
 - **Full-duplex Live voice (opt-in).** Google's gemini-live-duplex-1 listens while it talks: talk over it and its voice and running actions stop; say "stop" and the work stops. See [Live mode](#live-mode-preview).
 - **Consent before the first frame on Windows and Linux.** The client names every hosted service that gets your screen and sends nothing until you agree.
@@ -209,7 +212,7 @@ flowchart LR
 - **Six clocks.** Every action logs observation, transport, inference, dispatch, app response and feedback time to local JSONL. `freefall replay` prints the table; `freefall bench` measures capture and provider latency.
 - **MCP server.** `freefall mcp` lets other agents (Claude Code, Codex, Cursor) watch the screen, start tasks and send commands through the same safety gate. See [Use it from other agents](#use-it-from-other-agents-mcp).
 - **Brain server.** `freefall serve` runs the planner, decision model, safety gate and task list behind a local WebSocket. The macOS app streams frames and audio to it.
-- **Out of your way.** The app acts in Background mode by default and asks only before sending, deleting, paying or entering a password. Esc twice stops everything. The command line stays dry-run unless you pass `--live`. See [Safety](#safety).
+- **Out of your way.** The app offers Drive mode once after setup (and starts in Background until you allow Drive) and asks before sending, deleting, paying or entering a password. Esc twice stops everything. The command line stays dry-run unless you pass `--live`. See [Safety](#safety).
 
 ## Command line
 
@@ -234,14 +237,14 @@ Dry run on your real screen. It prints the commands and the OS events they would
 ```bash
 export OPENROUTER_API_KEY=...       # and OPENAI_API_KEY for the decision model
 freefall run --dry-run --text "search for Jev in the browser" \
-  --provider openrouter:anthropic/claude-haiku-5.5 --decider openai:gpt-6-luna
+  --provider openrouter:openai/gpt-6.1-terra --decider openai:gpt-6-luna
 ```
 
 When the dry run looks right, go live. Freefall asks you to confirm first. Press **Esc twice** within one second to stop everything; touching the mouse or keyboard pauses the agent.
 
 ```bash
 freefall run --live --text "search for Jev in the browser" \
-  --provider openrouter:anthropic/claude-haiku-5.5 --decider openai:gpt-6-luna
+  --provider openrouter:openai/gpt-6.1-terra --decider openai:gpt-6-luna
 ```
 
 Talk instead of typing:
@@ -318,7 +321,7 @@ When nothing answers at the brain URL (`ws://127.0.0.1:8765/v1/session` by defau
 To run the brain yourself (another port, a remote machine, your own keys from the environment), start it first and the app uses it as is, or turn off "Start the brain automatically" in Settings. Keys saved in the app are not sent to a brain you started; export them before `freefall serve`:
 
 ```bash
-freefall serve --provider openrouter:anthropic/claude-haiku-5.5 --decider openai:gpt-6-luna
+freefall serve --provider openrouter:openai/gpt-6.1-terra --decider openai:gpt-6-luna
 ```
 
 **Talk: hold ⌃Space** (Control and Space) from any app, and let go when you are done. The default is ⌃⇧Space (Control+Shift+Space) on a Mac with more than one keyboard layout, because macOS switches the input source on ⌃Space there. Or type in the popover. The shortcut is shown on the last onboarding screen, under the popover's ask field and in Settings > Shortcuts. Before you have a model key, try an instant command such as "scroll down" from the onboarding dry run.
@@ -353,9 +356,9 @@ If screen capture cannot start, the overlay says why. Check Screen Recording for
 | Mode | What it does | Your pointer | When you touch the mouse or keyboard |
 |---|---|---|---|
 | Dry-run | Plans the input and shows the companion at the target. Posts nothing. | untouched | the current command stops |
-| Background (app default) | Acts in the app it is working on through Accessibility (press, focus, insert text), else sends input to that app only. Another app can stay in front. | never moves | nothing: keep working in other apps |
-| Drive | Uses the real mouse and keyboard, like a person. Needs "Allow Drive mode" in Settings. | moves | you take over: the command stops and held keys and buttons are released |
-| Guide | Answers "how do I...?" out loud, then flies the companion to the right spot with a label and can circle, highlight or draw an arrow. Never clicks or types: the app refuses every acting command in this mode. | never moves | nothing: you are meant to follow along |
+| Background | Acts in the app it is working on through Accessibility (press, focus, insert text), else sends input to that app only. Another app can stay in front. Runs whenever Drive is not allowed. | never moves | nothing: keep working in other apps |
+| Drive (app default once allowed) | Uses the real mouse and keyboard, like a person, with a one-click Stop pill on screen. Offered once after setup (and in Settings > Safety > Allow Drive mode). | moves | you take over: the command stops and held keys and buttons are released |
+| Guide | Explains and points, flying the companion to the right spot with a label and optional circles, highlights or arrows. Never clicks or types: the app refuses every acting command in this mode. | never moves | nothing: you are meant to follow along |
 
 In Drive and Dry-run, moving the mouse or typing can interrupt a request while the model is still planning. Use the confirmation prompt normally when Freefall asks for approval.
 
@@ -398,7 +401,7 @@ Claude Code:
 claude mcp add freefall -- freefall mcp
 ```
 
-Codex (`~/.codex/config.toml`):
+Codex (your user-level `config.toml`):
 
 ```toml
 [mcp_servers.freefall]
@@ -437,7 +440,7 @@ Run `freefall serve` with the app connected and the MCP server drives the app th
 | `gemini:<model>` | Google Gemini, streamed |
 | `gemini-live:<model>` | Gemini Live API (audio and frames in) |
 | `gemini-computer-use:<model>` | Gemini Computer Use, actions converted to commands |
-| `openrouter:<model id>` | any model on OpenRouter, e.g. `openrouter:anthropic/claude-haiku-5.5` |
+| `openrouter:<model id>` | any model on OpenRouter, e.g. `openrouter:openai/gpt-6.1-terra` (default), or Claude Fable 5.2, Claude Opus 5.6, GPT-6.3 Astra, GPT-6 Luna |
 | `deepseek:<model>` | DeepSeek Chat Completions, streamed with thinking off, e.g. `deepseek:deepseek-flash` (`deepseek-v4-pro` cannot read images) |
 | `ollama:<model>`, `lmstudio:<model>`, `vllm:<model>`, `openai-compatible:<model>` | local or self-hosted servers |
 | `chatgpt:` or `chatgpt:<model>` | your ChatGPT plan, no API key: runs the Codex CLI you installed and signed in with (`codex login`), locked down (no shell, apps, web search or MCP servers, read-only, ephemeral) to one tool that returns command lines. In the app: Settings > Models > Use my ChatGPT plan |
@@ -557,7 +560,7 @@ For models that use a 0–1000 grid, Guide scales each point of a pen or marker 
 
 ## What leaves your computer
 
-While Freefall runs, it streams your screen to the model you pick, like other screen agents. The first time, one screen says so before any frame is sent: "Freefall sends your screen, plus the text and controls of the app you ask Freefall to use, even when another window covers it, and your voice, to <provider>, while it is running." You accept it once. While it is connected, the menu bar shows what goes where: "Screen → OpenAI" while it works for you, "Shared with OpenAI when you ask" while idle, and "OpenRouter (Google model)" when a router passes your request on.
+While Freefall runs, it streams your full screen by default to the model you pick (GPT-6.1 Terra by default), with a live indicator in the menu bar. Private mode (opt-in) sends only the windows of one app you pick. The first time, one consent sheet names the active model and recipients before any frame is sent: "Freefall sends your screen, plus the text and controls of the app you ask Freefall to use, even when another window covers it, and your voice, to <provider>, while it is running." You accept it once. While it is connected, the menu bar shows what goes where: "Screen → OpenAI" while it works for you, "Shared with OpenAI when you ask" while idle, and "OpenRouter (OpenAI model)" when a router passes your request on.
 
 The Windows and Linux previews do the same in the terminal. A run with `--text` prints the hosted services the brain reports and waits for Enter before the first frame; `--yes` accepts on the command line. The answer is kept in `~/.freefall/client-consent.json`, and a run that names a service you have not accepted asks again. A run without `--text` only checks the connection and sends no frame. `--fake` sends a test image, never your screen, and does not ask.
 
@@ -573,6 +576,8 @@ The Windows and Linux previews do the same in the terminal. A run with `--text` 
 | Live model (Google by default, or OpenAI) | Voice and screen | While Live is on: about 1 frame a second while you talk |
 | DeepSeek, if it is your model, no OpenAI key is saved and no speech model on this Mac is selected | Push-to-talk audio | Per push to talk |
 | OpenAI, if its key is saved | Push-to-talk audio, unless a speech model on this Mac is selected; the action and frame for the safety check | Per push to talk; per click or typed text |
+
+Per-step verify reads the controls of the shared app after each action to check it worked. It may quote a field value back to the model, scrubbed, and never from a password or secret field.
 
 A local model keeps it all on your Mac. Settings > Privacy switches between the whole screen and Private mode.
 
@@ -618,7 +623,7 @@ Replace the example URL with your gateway URL; for a gateway on another host, us
 
 **The app says it cannot find its brain.** Run `make app` in the Freefall folder (it records where the brain lives), then click Retry. `make doctor` explains anything else that is missing.
 
-**Windows or Linux?** Yes, in preview. Next to the Mac app, v0.3.1 ships a Windows installer (an MSI, not signed yet) and a Linux AppImage (X11 and Wayland), on the [releases page](https://github.com/walidboulanouar/freefall/releases/latest). On both, nothing is captured or sent before you agree to the services named. Both still need more testing on real machines, so expect rough edges and please report what you find.
+**Windows or Linux?** Yes, in preview. Next to the Mac app, v0.4.0 ships a Windows installer (an MSI, not signed yet) and a Linux AppImage (X11 and Wayland), on the [releases page](https://github.com/walidboulanouar/freefall/releases/latest). On both, nothing is captured or sent before you agree to the services named. Both still need more testing on real machines, so expect rough edges and please report what you find.
 
 <a id="intel-mac"></a>**Intel Mac?** Not supported, and not tested; Freefall says so plainly instead of failing. `Freefall-macOS.dmg` is built for Apple silicon only. A source install (`make app`) stops at the `cryptography` package: since version 49 it ships no ready-made wheel for Intel Macs, so pip builds it, which needs a Rust toolchain and OpenSSL 3 (macOS only has LibreSSL). Freefall does not pin an older `cryptography` because those versions have known security advisories. To try anyway, at your own risk: install Rust with [rustup](https://rustup.rs) and OpenSSL 3 (for example Homebrew's `openssl@3` formula), then run `export OPENSSL_DIR="$(brew --prefix openssl@3)"` and `make app` (the [cryptography install docs](https://cryptography.io/en/latest/installation/#building-cryptography-on-macos) have the details). Other parts may still not work on an Intel Mac.
 
