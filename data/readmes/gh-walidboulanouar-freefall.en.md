@@ -194,11 +194,11 @@ flowchart LR
 
 - **Native macOS app.** A menu-bar app with push to talk (hold the talk shortcut, ⌃Space by default), an on-screen companion that shows where it is about to act, and four input modes: Drive (the guided default once allowed on first run), Background (works inside another app while your pointer stays put), Dry-run, and Guide (explains, points and draws, never acts). See [The macOS app](#the-macos-app).
 - **Faster, reliable execution.** On macOS, Freefall checks each step right after it runs by default so fewer runs report done before the task is actually finished.
-- **Spoken replies, off by default.** Answers are written on screen. Turn on Speak replies (Settings > Voice) and every reply is spoken as it arrives, on your Mac with no key and no network. An OpenAI voice is optional. The talk shortcut (⌃Space by default) or Esc stops it at once.
+- **Answers written on screen.** The answer card shows the reply as it streams. Spoken replies are off in v0.4.0; voice input works as before.
 - **Any model, GPT-6.1 Terra by default.** The default planner is **GPT-6.1 Terra** (`openrouter:openai/gpt-6.1-terra`, or `openai:gpt-6.1-terra` with a direct OpenAI key). Switch anytime to **Claude Fable 5.2**, **Claude Opus 5.6**, **GPT-6.3 Astra**, **GPT-6 Luna**, Gemini, DeepSeek, Ollama, LM Studio, vLLM, any OpenAI-compatible server, or your ChatGPT plan through the Codex CLI. No vendor SDKs; every adapter is a thin HTTP client.
 - **Safe first-run model selection.** On first launch Freefall picks a working model that passed safety checks (GPT-6.1 Terra for OpenAI or OpenRouter keys), and keeps that pick. A model you choose always wins.
 - **Sign in with ChatGPT (Mac).** One click runs the Codex sign-in and switches to your ChatGPT plan, with the usual disclosure first.
-- **Full-duplex Live voice (opt-in).** Google's gemini-live-duplex-1 listens while it talks: talk over it and its voice and running actions stop; say "stop" and the work stops. See [Live mode](#live-mode-preview).
+- **Full-duplex Live voice (opt-in).** Google's gemini-live-duplex-1 listens continuously and replies in text on screen (no spoken replies in v0.4.0). Talk over it or say "stop" and running actions stop. See [Live mode](#live-mode-preview).
 - **Consent before the first frame on Windows and Linux.** The client names every hosted service that gets your screen and sends nothing until you agree.
 - **Continuous screen.** ScreenCaptureKit capture that only sends changed frames, downscaled and timestamped. Retina and multi-display aware. Hide any app from capture with `--exclude-app <bundle id>`.
 - **Voice in.** Live microphone or a WAV file. Partial transcripts are checked while you speak, and the agent starts as soon as the request is complete.
@@ -461,6 +461,8 @@ Speech-to-text (`--stt`) for push to talk: `openai:gpt-4o-mini-transcribe` by de
 | `whisper:turbo` | 1.1 GB | 99 languages, slow on Intel Macs |
 
 In the app, download and pick one in Settings > Voice. From the command line: `freefall speech-model install parakeet:v3`, then `freefall serve --stt parakeet:v3`. The speech engine (ONNX Runtime, about 121 MB) comes with Freefall.dmg; a source install adds it when its Python is 3.12 or 3.13 (`make app`, or `pip install -e '.[local-stt]'`). Nothing installs Python packages later: Settings > Voice only downloads the model. While a model here is in use, your voice stays on this Mac and Live mode stays off. Files come from Hugging Face, pinned to a revision and checked by SHA-256; a copy already downloaded by Handy is reused. After that, transcription is offline. Parakeet and Canary are by NVIDIA (CC BY 4.0), Whisper by OpenAI; the ONNX files are by istupakov and onnx-community.
+
+Before downloading or copying a speech model, the installer checks whether the missing files fit on the destination drive. If space is short, it reports the minimum number of bytes to free. Replacing existing files may need additional temporary space.
 
 To remove a downloaded model, run `freefall speech-model remove <model>`, for example `freefall speech-model remove parakeet:v3`. If Windows says a file is in use, close the program using the model and retry. The command prints `missing` once the model folder is gone.
 
