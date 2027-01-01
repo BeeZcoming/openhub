@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:58:13.363237",
+  "generated_at": "2027-01-01T04:12:54.426078",
   "items": [
     {
       "id": "gh-public-apis-public-apis",
@@ -24,13 +24,13 @@
         "list"
       ],
       "license": "MIT",
-      "stars": 507430,
+      "stars": 507633,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -59,13 +59,13 @@
         "claude"
       ],
       "license": "NOASSERTION",
-      "stars": 181860,
+      "stars": 181899,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -94,13 +94,13 @@
         "grok"
       ],
       "license": "MIT",
-      "stars": 165355,
+      "stars": 165560,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -129,13 +129,13 @@
         "deepagents"
       ],
       "license": "MIT",
-      "stars": 151379,
+      "stars": 151416,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -164,13 +164,13 @@
         "cursorai"
       ],
       "license": "GPL-3.0",
-      "stars": 145323,
+      "stars": 145328,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -199,13 +199,13 @@
         "multi-platform"
       ],
       "license": "MIT",
-      "stars": 123260,
+      "stars": 123359,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -234,48 +234,13 @@
         "cursor"
       ],
       "license": "AGPL-3.0",
-      "stars": 92113,
+      "stars": 92292,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
-      "releases": {
-        "tag": null,
-        "assets": []
-      }
-    },
-    {
-      "id": "gh-rtk-ai-rtk",
-      "type": "software",
-      "title": {
-        "zh": "rtk",
-        "en": "rtk"
-      },
-      "description": {
-        "zh": "",
-        "en": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies"
-      },
-      "url": "https://github.com/rtk-ai/rtk",
-      "repo": "rtk-ai/rtk",
-      "category": [],
-      "tags": [
-        "agentic-coding",
-        "ai-coding",
-        "anthropic",
-        "claude-code",
-        "cli",
-        "command-line-tool"
-      ],
-      "license": "Apache-2.0",
-      "stars": 91913,
-      "status": "draft",
-      "featured": false,
-      "managed_by": "bot",
-      "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -304,13 +269,48 @@
         "claude-code"
       ],
       "license": "MIT",
-      "stars": 91818,
+      "stars": 92040,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
+      "releases": {
+        "tag": null,
+        "assets": []
+      }
+    },
+    {
+      "id": "gh-rtk-ai-rtk",
+      "type": "software",
+      "title": {
+        "zh": "rtk",
+        "en": "rtk"
+      },
+      "description": {
+        "zh": "",
+        "en": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies"
+      },
+      "url": "https://github.com/rtk-ai/rtk",
+      "repo": "rtk-ai/rtk",
+      "category": [],
+      "tags": [
+        "agentic-coding",
+        "ai-coding",
+        "anthropic",
+        "claude-code",
+        "cli",
+        "command-line-tool"
+      ],
+      "license": "Apache-2.0",
+      "stars": 92017,
+      "status": "draft",
+      "featured": false,
+      "managed_by": "bot",
+      "source": "github-api",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -339,13 +339,13 @@
         "llm"
       ],
       "license": "Apache-2.0",
-      "stars": 89616,
+      "stars": 89655,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -374,13 +374,13 @@
         "in-memory-database"
       ],
       "license": "NOASSERTION",
-      "stars": 78209,
+      "stars": 78247,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -409,13 +409,13 @@
         "website"
       ],
       "license": "MIT",
-      "stars": 67028,
+      "stars": 67036,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -444,13 +444,13 @@
         "microblog"
       ],
       "license": "MIT",
-      "stars": 65394,
+      "stars": 65413,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -479,13 +479,13 @@
         "hacktoberfest"
       ],
       "license": "NOASSERTION",
-      "stars": 62981,
+      "stars": 63010,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -514,13 +514,13 @@
         "good-first-contribution"
       ],
       "license": "MIT",
-      "stars": 57390,
+      "stars": 57405,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -549,13 +549,13 @@
         "c-plus-plus"
       ],
       "license": "CC0-1.0",
-      "stars": 52720,
+      "stars": 52734,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -584,13 +584,13 @@
         "t3-stack"
       ],
       "license": "MIT",
-      "stars": 51185,
+      "stars": 51200,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -619,13 +619,13 @@
         "rust"
       ],
       "license": "Apache-2.0",
-      "stars": 51017,
+      "stars": 51063,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -654,13 +654,13 @@
         "frontend"
       ],
       "license": null,
-      "stars": 48832,
+      "stars": 48849,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -689,13 +689,13 @@
         "linux"
       ],
       "license": "MIT",
-      "stars": 47834,
+      "stars": 48344,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -724,13 +724,13 @@
         "hacktoberfest"
       ],
       "license": "Apache-2.0",
-      "stars": 47112,
+      "stars": 47120,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -759,13 +759,13 @@
         "enterprise"
       ],
       "license": "MIT",
-      "stars": 47049,
+      "stars": 47074,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -794,13 +794,13 @@
         "open-source"
       ],
       "license": "NOASSERTION",
-      "stars": 46974,
+      "stars": 46999,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -829,13 +829,13 @@
         "headless"
       ],
       "license": "MIT",
-      "stars": 46422,
+      "stars": 46426,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -864,13 +864,13 @@
         "open-source"
       ],
       "license": "AGPL-3.0",
-      "stars": 44873,
+      "stars": 44939,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -899,13 +899,13 @@
         "instruction-set"
       ],
       "license": "Apache-2.0",
-      "stars": 44732,
+      "stars": 44749,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -934,13 +934,13 @@
         "dropbox"
       ],
       "license": "AGPL-3.0",
-      "stars": 44521,
+      "stars": 44526,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -955,7 +955,7 @@
       },
       "description": {
         "zh": "",
-        "en": "🕵️‍♂️ Collect a dossier on a person by username from 6K websites"
+        "en": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites"
       },
       "url": "https://github.com/soxoj/maigret",
       "repo": "soxoj/maigret",
@@ -969,13 +969,13 @@
         "investigation"
       ],
       "license": "MIT",
-      "stars": 42541,
+      "stars": 43036,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -1004,13 +1004,13 @@
         "coding-agent"
       ],
       "license": "MIT",
-      "stars": 41308,
+      "stars": 41317,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
@@ -1039,13 +1039,13 @@
         "invideo-alternative"
       ],
       "license": "MIT",
-      "stars": 40832,
+      "stars": 41002,
       "status": "draft",
       "featured": false,
       "managed_by": "bot",
       "source": "github-api",
-      "created_at": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
       "releases": {
         "tag": null,
         "assets": []
